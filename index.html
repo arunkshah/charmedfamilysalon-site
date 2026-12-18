@@ -385,28 +385,6 @@
 </aside>
 
 <main id="main-content">
-<template id="festive-2026">
-  <a href="https://wa.me/918981965553?text=Hi%2C%20I%27d%20like%20to%20book%20the%20Christmas%20and%20New%20Year%20offer." style="display:block;background:#720e1b" target="_blank" rel="noopener">
-    <picture>
-      <source media="(max-width: 640px)" srcset="/Images/offers/festive-2026-mobile.webp" width="1080" height="1350">
-      <img src="/Images/offers/festive-2026-wide.webp" width="1640" height="720" fetchpriority="high" style="display:block;width:100%;max-width:1180px;height:auto;margin:auto" alt="Christmas &amp; New Year offer. 20% off bills above ₹1,000 from 20 December 2026 to 5 January 2027. Not valid with packages or other offers. Terms apply. Book on WhatsApp at +91 89819 65553.">
-    </picture>
-  </a>
-</template>
-<script>
-  (() => {
-    if (Date.now() >= Date.parse('2027-01-06T00:00:00+05:30')) return;
-    const template = document.getElementById('festive-2026');
-    const banner = template.content.firstElementChild.cloneNode(true);
-    const header = document.getElementById('site-header');
-    function positionBanner() {
-      if (!header.classList.contains('scrolled')) banner.style.marginTop = header.offsetHeight + 'px';
-    }
-    positionBanner();
-    window.addEventListener('resize', positionBanner);
-    template.replaceWith(banner);
-  })();
-</script>
 <!-- HERO -->
 <section class="hero" aria-label="Hero">
   <div class="hero-line" aria-hidden="true"></div>
