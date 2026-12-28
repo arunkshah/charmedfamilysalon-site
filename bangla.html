@@ -368,7 +368,8 @@
     <img class="hero-photo" data-v="Images/home/bride" data-src="Images/home/bride-900.webp" data-srcset="Images/home/bride-600.webp 480w, Images/home/bride-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="600" height="800" alt="">
   </div>
   <div class="hero-inner">
-    <a class="hero-offer" id="xmas-strip" href="#xmas-offer" hidden><b>২০% ছাড়</b> ₹১,০০০-এর বেশি বিলে · ৫ জানুয়ারি পর্যন্ত</a>
+    <a class="hero-offer" id="xmas-strip" href="https://wa.me/918981965553?text=Hi%2C%20I%27d%20like%20to%20book%20the%20Christmas%20and%20New%20Year%20offer." target="_blank" rel="noopener" hidden><b>২০% ছাড়</b> ₹১,০০০-এর বেশি বিলে · ৫ জানুয়ারি পর্যন্ত</a>
+    <script>if (Date.now() < Date.parse('2027-01-06T00:00:00+05:30')) document.getElementById('xmas-strip').hidden = false;</script>
     <div class="hero-status-pill" aria-label="Availability">
       <span class="pulse" aria-hidden="true"></span>
       <span id="hero-status-text">সপ্তাহে ৭ দিন খোলা · সকাল ১০টা – রাত ৯টা</span>
@@ -401,24 +402,6 @@
   <div><b data-to="7">7</b><span>দিনই খোলা, সকাল ১০টা – রাত ৯টা</span></div>
   <div><b>24/7</b><span>অনলাইন বুকিং</span></div>
 </section>
-<template id="festive-2026">
-  <a href="https://wa.me/918981965553?text=Hi%2C%20I%27d%20like%20to%20book%20the%20Christmas%20and%20New%20Year%20offer." style="display:block;background:#720e1b" target="_blank" rel="noopener">
-    <picture>
-      <source media="(max-width: 640px)" srcset="/Images/offers/festive-2026-mobile.webp" width="1080" height="1350">
-      <img src="/Images/offers/festive-2026-wide.webp" width="1640" height="720" loading="lazy" decoding="async" style="display:block;width:100%;max-width:1180px;height:auto;margin:auto" alt="Christmas &amp; New Year offer. 20% off bills above ₹1,000 from 20 December 2026 to 5 January 2027. Not valid with packages or other offers. Terms apply. Book on WhatsApp at +91 89819 65553.">
-    </picture>
-  </a>
-</template>
-<script>
-  (() => {
-    if (Date.now() >= Date.parse('2027-01-06T00:00:00+05:30')) return;
-    const template = document.getElementById('festive-2026');
-    const banner = template.content.firstElementChild.cloneNode(true);
-    banner.id = 'xmas-offer';
-    template.replaceWith(banner);
-    document.getElementById('xmas-strip').hidden = false;
-  })();
-</script>
 <!-- BOOK ONLINE -->
 <section class="book-bg" id="book" aria-label="Book online">
   <div class="emblem" aria-hidden="true"><i style="--t:0deg"></i><i style="--t:15deg"></i><i style="--t:30deg"></i><i style="--t:45deg"></i><i style="--t:60deg"></i><i style="--t:75deg"></i><i style="--t:90deg"></i><i style="--t:105deg"></i><i style="--t:120deg"></i><i style="--t:135deg"></i><i style="--t:150deg"></i><i style="--t:165deg"></i></div>
