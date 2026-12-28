@@ -12,6 +12,9 @@
   <meta name="keywords" content="unisex salon Garia, mens salon Garia Kolkata, mens haircut Garia, beard styling Kolkata, hair salon Garia, beauty parlour Garia, bridal makeup Kolkata, family salon near me, keratin treatment Garia, kids haircut Garia">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://charmedfamilysalon.com/">
+  <link rel="alternate" hreflang="en" href="https://charmedfamilysalon.com/">
+  <link rel="alternate" hreflang="bn" href="https://charmedfamilysalon.com/bangla.html">
+  <link rel="alternate" hreflang="x-default" href="https://charmedfamilysalon.com/">
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1","h2","[itemprop=name]","[itemprop=telephone]","[itemprop=address]"]}}</script>
   <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
@@ -30,7 +33,7 @@
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":["BeautySalon","HairSalon"],"name":"Charmed Family Salon","alternateName":"Charmed Unisex Salon","image":"https://charmedfamilysalon.com/assets/og-image.webp","url":"https://charmedfamilysalon.com","telephone":"+918981965553","email":"info@charmedfamilysalon.com","hasMap":"https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc","sameAs":["https://www.instagram.com/charmedfamilysalon/","https://www.facebook.com/profile.php?id=61579644848521","https://www.youtube.com/@Charmedfamilysalon","https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc","https://wa.me/918981965553"],"@id":"https://charmedfamilysalon.com/#salon","dateModified":"2026-10-05","description":"Premium unisex salon in Garia, Kolkata offering hair, grooming, skin and bridal services for men, women and kids.","address":{"@type":"PostalAddress","streetAddress":"259, Anandapally Ln, Mahamaya Tala, Garia","addressLocality":"Kolkata","addressRegion":"West Bengal","postalCode":"700084","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":22.4531205,"longitude":88.3873642},"areaServed":[{"@type":"Place","name":"Garia"},{"@type":"Place","name":"Baghajatin"},{"@type":"Place","name":"Sonarpur"},{"@type":"Place","name":"Narendrapur"},{"@type":"Place","name":"Patuli"},{"@type":"Place","name":"Mukundapur"},{"@type":"Place","name":"Santoshpur"},{"@type":"Place","name":"Bansdroni"},{"@type":"Place","name":"Regent Park"},{"@type":"Place","name":"Jadavpur"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"}],"priceRange":"₹₹"}</script>
 
-  <link rel="preload" href="Images/Logo/Coloured.webp" as="image" type="image/webp">
+  <link rel="preload" as="image" href="Images/home/hair-900.webp" imagesrcset="Images/home/hair-600.webp 480w, Images/home/hair-900.webp 720w" imagesizes="(max-width:768px) 60vw, 50vw" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -79,183 +82,155 @@
 
   <style>
     /* ── HERO ── */
-    .hero {
-      background: var(--cream);
-      background-image:
-        radial-gradient(circle at 88% 22%, rgba(183,135,70,0.14) 0%, transparent 45%),
-        radial-gradient(circle at 12% 92%, rgba(183,135,70,0.08) 0%, transparent 50%),
-        radial-gradient(circle at 50% 50%, rgba(255,255,255,0.4) 0%, transparent 70%);
-      display: flex; align-items: center;
-      padding: 100px 48px 56px;
-      position: relative; overflow: hidden;
-    }
-    .hero::before {
-      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.5; z-index: 1;
-      background-image:
-        linear-gradient(rgba(183,135,70,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(183,135,70,0.04) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 80%);
-      -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 80%);
-    }
-    .hero-deco {
-      position: absolute; right: -2%; bottom: -8%;
-      font-family: var(--serif); font-size: clamp(120px,16vw,240px);
-      font-weight: 600; color: rgba(183,135,70,0.05);
-      line-height: 1; pointer-events: none; user-select: none; white-space: nowrap;
-      letter-spacing: -0.02em; font-style: italic;
-    }
-    .hero-line {
-      position: absolute; left: 0; top: 15%; bottom: 15%;
-      width: 1px;
-      background: linear-gradient(to bottom, transparent, rgba(183,135,70,0.4), transparent);
-    }
-    .hero-line::after {
-      content: ''; position: absolute; left: -3px; top: 50%; width: 7px; height: 7px;
-      border-radius: 50%; background: var(--bronze);
-      box-shadow: 0 0 16px rgba(183,135,70,0.6);
-    }
-    .hero-inner {
-      max-width: 1240px; margin: 0 auto; width: 100%; position: relative; z-index: 2;
-      display: grid; grid-template-columns: 1.25fr 1fr; gap: 72px; align-items: center;
-    }
-    .hero-left { min-width: 0; }
-    .hero-right { min-width: 0; }
+    .hero { position: relative; overflow: hidden; background: #1e1c1a; color: #fff; padding: 0; min-height: min(760px, 92vh); display: flex; }
+    .hero-media { position: absolute; top: 0; right: 0; bottom: 0; width: 58%; }
+    .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; opacity: 0; transform: scale(1.03); transition: opacity .54s cubic-bezier(.2,.7,.22,1); }
+    .hero-photo.on { opacity: 1; animation: heroMove 16s ease-in-out infinite alternate; }
+    @keyframes heroMove { from { transform: scale(1.03); } to { transform: scale(1.13) translate(-1.5%, 1.5%); } }
+    .hero-media { overflow: hidden; transform: scale(var(--drift, 1)); transform-origin: 50% 30%; }
+    .hero-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #1e1c1a 0%, rgba(30,28,26,.55) 32%, rgba(30,28,26,0) 65%), linear-gradient(0deg, rgba(30,28,26,.45), rgba(30,28,26,0) 35%); }
+    .hero-inner { position: relative; z-index: 2; width: 100%; max-width: 1296px; margin: auto; padding: 112px 48px 56px; }
+    .hero-inner > * { max-width: 600px; }
+    .hero-offer, .hero-rating, .book-card, .lang-switch a { text-decoration: none; }
+    .hero-offer { display: table; margin-bottom: 14px; padding: 9px 16px; border-radius: 999px; background: #8e1526; color: #fff; font-size: 14px; }
+    .hero-offer[hidden] { display: none; }
+    .hero-offer b { color: var(--gold-accent); }
+    .hero-status-pill { display: flex; width: max-content; align-items: center; gap: 10px; font-size: 13px; color: rgba(255,255,255,.85); margin-bottom: 20px; }
+    .hero-status-pill .pulse { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
+    .hero-status-pill.closed .pulse { background: #e58a8a; }
+    h1 { font-family: var(--serif); font-size: clamp(44px,5vw,66px); font-weight: 500; color: #fff; line-height: 1.04; margin-bottom: 20px; letter-spacing: -0.01em; }
+    h1 em { font-style: italic; color: #e9c48f; }
+    .hero-sub { font-size: 17px; color: rgba(255,255,255,.86); margin-bottom: 28px; max-width: 460px; line-height: 1.6; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .hero .btn-ghost { color: #fff; border: 1px solid rgba(255,255,255,.55); border-radius: 4px; padding: 14px 26px; }
+    .hero-rating { display: flex; width: max-content; max-width: 100%; align-items: center; gap: 8px; color: #fff; font-size: 14px; padding: 6px 0; }
+    .hero-rating b { font-size: 18px; } .hero-stars { color: #e9b65c; letter-spacing: 2px; }
+    .hero-tabs, .book-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .hero-tabs { margin-top: 24px; }
+    .hero-tabs button, .book-tabs button { font: 500 14px var(--sans); min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; background: transparent; }
+    .hero-ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; }
+    .hero-inner .hero-tabs { margin-top: 0; gap: 18px; }
+    .hero-tabs button { color: #fff; border: 0; padding: 0; display: flex; align-items: center; gap: 10px; opacity: .75; transition: opacity .3s; border-radius: 28px; }
+    .hero-tabs button.on, .hero-tabs button:hover { opacity: 1; }
+    .hero-tabs img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid transparent; box-shadow: 0 0 0 1px rgba(255,255,255,.35); transition: box-shadow .3s, transform .3s; }
+    .hero-tabs .on img { box-shadow: 0 0 0 2px #e9c48f; transform: scale(1.06); }
+    .hero-arrows { display: flex; }
+    .hero-arrows button { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: #fff; cursor: pointer; }
+    .hero-pause .i-play, .hero-pause.off .i-pause { display: none; } .hero-pause.off .i-play { display: inline; }
+    .hero-actions a, .btn-primary { transition: transform .35s, background .35s; } .hero-actions a:hover, .btn-primary:hover { transform: translateY(-3px); }
 
-    .hero-status-pill {
-      display: inline-flex; align-items: center; gap: 10px;
-      padding: 8px 16px 8px 14px;
-      background: rgba(255,255,255,0.7);
-      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(183,135,70,0.22);
-      border-radius: 999px;
-      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
-      color: var(--dark2); font-weight: 500; margin-bottom: 28px;
-      box-shadow: 0 2px 8px rgba(80,55,20,0.04);
-    }
-    .hero-status-pill .pulse {
-      width: 8px; height: 8px; border-radius: 50%; background: #22c55e;
-      box-shadow: 0 0 0 0 rgba(34,197,94,0.6);
-      animation: heroPulse 2s infinite;
-    }
-    .hero-status-pill.closed .pulse {
-      background: #ce5f5f;
-      animation: none;
-      box-shadow: 0 0 0 3px rgba(206,95,95,0.18);
-    }
-    @keyframes heroPulse {
-      0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.55); }
-      70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
-      100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
-    }
+    /* header clears over the photo, turns solid on scroll */
+    #site-header .nav-bar { transition: background .35s, height .3s, box-shadow .35s; }
+    #site-header:not(.scrolled) .nav-bar { background: linear-gradient(rgba(20,18,16,.88), rgba(20,18,16,.6) 65%, rgba(20,18,16,0)) no-repeat; border-bottom: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 
-    .hero-eyebrow {
-      font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
-      color: var(--bronze); margin-bottom: 24px;
-      display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-    }
-    .hero-eyebrow::before { content: ''; display: block; width: 36px; height: 1px; background: var(--bronze); }
-    .hero-eyebrow .pipe { color: rgba(183,135,70,0.4); }
+    .facts { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--dark); color: #fff; padding: 30px max(48px, calc((100vw - 1200px) / 2)); }
+    .facts::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: linear-gradient(90deg, #e2c597, #b48f58 70%, transparent); }
+    .facts b { display: block; font: 500 38px/1.1 var(--serif); color: #e9c48f; font-variant-numeric: lining-nums; } .facts span { font-size: 14px; color: rgba(255,255,255,.8); }
 
-    h1 { font-family: var(--serif); font-size: clamp(36px,5vw,64px); font-weight: 500; color: var(--dark2); line-height: 1.1; margin-bottom: 22px; letter-spacing: -0.01em; white-space: nowrap; }
-    h1 em { font-style: italic; color: var(--bronze); position: relative; }
-    h1 em::after {
-      content: ''; position: absolute; left: 0; right: 0; bottom: 0.06em; height: 0.08em;
-      background: linear-gradient(90deg, rgba(183,135,70,0.35), rgba(183,135,70,0));
-      border-radius: 2px;
-    }
+    .book-bg { position: relative; overflow: hidden; } .book-bg .section-inner { position: relative; }
+    .emblem { position: absolute; right: -90px; top: -70px; width: 300px; height: 300px; opacity: .3; pointer-events: none; transform: rotate(var(--spin, 0deg)); }
+    .emblem i { position: absolute; inset: 0 32%; border: 1px solid var(--bronze); border-radius: 50%; transform: rotateZ(var(--t)); }
+    .book-card img, .gp img { transition: transform .8s cubic-bezier(.2,.7,.2,1), clip-path .9s ease-out; }
+    .book-card:hover img, .gp:hover img { transform: scale(1.05); }
 
-    .hero-sub { font-size: 16px; color: var(--muted); margin-bottom: 28px; max-width: 520px; line-height: 1.7; }
+    .hero-photo[data-v], .hero-photo.hero-vid { transform: none; animation: none; }
+    .ai-tag { position: absolute; z-index: 3; right: 16px; top: 88px; font-size: 11px; color: rgba(255,255,255,.85); background: rgba(20,18,16,.5); padding: 3px 9px; border-radius: 99px; } .ai-tag[hidden] { display: none; }
+    .hero-ctl { border-top: 1px solid rgba(255,255,255,.28); padding-top: 18px; }
+    .hero-pause { border: 1px solid rgba(255,255,255,.6) !important; border-radius: 50%; }
+    .book-card { position: relative; } .book-card .book-go { text-decoration: none; } .book-card .book-go::after { content: ''; position: absolute; inset: 0; }
+    .watch { position: absolute; z-index: 2; top: 10px; right: 10px; display: flex; align-items: center; gap: 5px; min-height: 36px; padding: 0 12px; border: 1px solid rgba(255,255,255,.35); border-radius: 99px; background: rgba(30,28,26,.72); color: #fff; font: 500 12px var(--sans); cursor: pointer; transition: transform .3s; } .watch:hover { transform: scale(1.06); }
+    #film { width: min(100vw, 430px); height: min(100dvh, 764px); max-width: none; max-height: none; margin: auto; padding: 0; border: 0; border-radius: 18px; overflow: hidden; background: #1e1c1a; color: #fff; }
+    #film[open] { animation: emerge .32s cubic-bezier(.2,.75,.25,1) both; } #film::backdrop { background: rgba(20,16,14,.82); }
+    @keyframes emerge { from { transform: translate3d(0,14px,0) scale(.985); opacity: 0; } }
+    .film-stage img, .film-stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s; } .film-stage video.on { opacity: 1; } .film-stage img.on { opacity: 1; animation: filmMove 3s linear both; }
+    @keyframes filmMove { from { transform: scale(1.02); } to { transform: scale(1.1) translateY(-1%); } }
+    #film .ai-tag { top: 68px; right: 14px; } #film::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(20,16,14,.9), rgba(20,16,14,0) 38%, rgba(20,16,14,0) 80%, rgba(20,16,14,.6)); }
+    .film-bars { position: absolute; z-index: 3; top: 12px; left: 14px; right: 14px; display: flex; gap: 5px; } .film-bars i { flex: 1; height: 3px; border-radius: 3px; background: rgba(255,255,255,.35); overflow: hidden; } .film-bars i::after { content: ''; display: block; height: 100%; background: #fff; transform: scaleX(0); transform-origin: left; } .film-bars .done::after { transform: none; } .film-bars .run::after { animation: fill var(--t, 2s) linear forwards; } @keyframes fill { to { transform: none; } }
+    .film-x { position: absolute; z-index: 5; top: 24px; right: 8px; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: #fff; cursor: pointer; }
+    .film-info { position: absolute; z-index: 4; left: 20px; right: 20px; bottom: 22px; display: flex; justify-content: space-between; align-items: center; gap: 14px; } .film-info strong { display: block; font: 500 26px/1.2 var(--serif); } .film-info span { font-size: 14px; }
+    .film-nav { position: absolute; z-index: 2; inset: 70px 0 110px; display: flex; } .film-nav button { flex: 1; background: none; border: 0; cursor: pointer; }
+    .footer-cta { background: #241c18; padding: 175px 48px; } .footer-cta .ai-tag { top: 14px; } .footer-cta::before { z-index: 1; background: none; }
+    .footer-cta-inner { z-index: 2; } .footer-cta-inner > div:first-child { flex-basis: 100%; }
+    video.closing { opacity: 0; transition: opacity .6s; animation: none; } video.closing.on { opacity: 1; }
+    .closing { position: absolute; right: 0; top: 0; width: min(38%, 540px); height: 100%; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); animation: heroMove 16s ease-in-out infinite alternate; }
 
-    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
-    .hero-reassure { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); margin-bottom: 36px; letter-spacing: 0.01em; }
-    .hero-reassure .dot { width: 6px; height: 6px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px rgba(34,197,94,0.15); flex-shrink: 0; }
+    /* scroll reveals: only hidden once the script is running */
+    .rv { opacity: 0; transform: translateY(28px); transition: opacity 1s cubic-bezier(.2,.7,.2,1) var(--d, 0s), transform 1s cubic-bezier(.2,.7,.2,1) var(--d, 0s), border-color .2s; }
+    .rv.in { opacity: 1; transform: none; }
+    .rv:not(.in) img { clip-path: inset(0 0 12%); transform: scale(1.1); }
+    .w { display: inline-block; opacity: 0; transform: translateY(.45em); filter: blur(5px); transition: opacity .9s, transform .9s cubic-bezier(.2,.7,.2,1), filter .9s; transition-delay: calc(var(--i) * 70ms); }
+    .in .w { opacity: 1; transform: none; filter: none; }
+    .facts.go::before { transform: scaleX(0); transform-origin: left; transition: transform 1.6s cubic-bezier(.77,0,.18,1) .2s; } .facts.go.in::before { transform: none; }
+    .lang-switch { display: flex; gap: 2px; align-items: center; }
+    .lang-switch a { color: rgba(255,255,255,.92); font-size: 13px; padding: 10px 8px; line-height: 1.4; }
+    .lang-switch a.on { color: var(--gold-accent); font-weight: 500; }
 
-    /* ─ Trust card (right column) ─ */
-    .trust-card {
-      position: relative;
-      background: linear-gradient(180deg, rgba(255,255,255,0.78), rgba(255,255,255,0.52));
-      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(183,135,70,0.18);
-      border-radius: 28px;
-      padding: 36px 34px;
-      box-shadow:
-        0 30px 60px -25px rgba(80,55,20,0.18),
-        0 1px 0 rgba(255,255,255,0.6) inset;
-    }
-    .trust-card::before {
-      content: ''; position: absolute; inset: -1px; border-radius: inherit; pointer-events: none;
-      background: linear-gradient(135deg, rgba(183,135,70,0.5), transparent 40%, transparent 60%, rgba(183,135,70,0.25));
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor; mask-composite: exclude;
-      padding: 1px; opacity: 0.6;
-    }
-    .trust-card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
-    .trust-card-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
-    .trust-card-google {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 11px; font-weight: 500; color: var(--dark2);
-      padding: 5px 10px; border-radius: 999px;
-      background: rgba(255,255,255,0.7); border: 1px solid var(--border);
-    }
-    .trust-card-g { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 14px; line-height: 1; }
-    .trust-card-g .b { color: #4285F4; } .trust-card-g .r { color: #EA4335; } .trust-card-g .y { color: #FBBC05; } .trust-card-g .gr { color: #34A853; }
-    .trust-rating-row { display: flex; align-items: flex-end; gap: 18px; margin-bottom: 14px; }
-    .trust-rating-num { font-family: var(--serif); font-size: 76px; font-weight: 500; color: var(--dark2); line-height: 0.9; letter-spacing: -0.02em; }
-    .trust-rating-out { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
-    .trust-stars { color: var(--bronze); font-size: 18px; letter-spacing: 4px; margin-bottom: 6px; }
-    .trust-reviews { font-size: 13px; color: var(--muted); }
-    .trust-reviews b { color: var(--dark2); font-weight: 500; }
+    /* ── BOOK ONLINE ── */
+    .book-bg { background: var(--white); scroll-margin-top: 60px; }
+    .book-bg .services-header { margin-bottom: 28px; }
+    .book-tabs { margin-bottom: 24px; }
+    .book-tabs button { color: var(--dark2); border: 1px solid var(--border); }
+    .book-tabs button.on { background: var(--dark2); color: #fff; border-color: var(--dark2); }
+    .book-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .book-card { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; padding-bottom: 14px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; color: var(--dark2); background: var(--cream); transition: border-color .2s; }
+    .book-card[hidden] { display: none; }
+    .book-card:hover { border-color: var(--bronze); }
+    .book-card img { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; margin-bottom: 8px; }
+    .book-name { grid-column: 1; padding-left: 14px; font-weight: 500; font-size: 15px; line-height: 1.3; }
+    .book-meta { grid-column: 1; padding-left: 14px; font-size: 13px; color: var(--muted); }
+    .book-meta b { color: var(--dark2); font-weight: 500; }
+    .book-go { grid-column: 2; grid-row: 2 / span 2; margin-right: 14px; padding: 9px 15px; border-radius: 999px; background: #855f2b; color: #fff; font-size: 13px; font-weight: 500; }
+    .gp-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 0 0 32px; }
+    .gp { grid-column: span 2; border-radius: 12px; overflow: hidden; height: 320px; }
+    .gp.wide { grid-column: span 3; } .gp img { width: 100%; height: 100%; object-fit: cover; }
+    .gp:nth-child(1) { order: 1; } .gp:nth-child(5) { order: 1; } .gp { order: 2; }
 
-    .trust-divider { height: 1px; background: var(--border); margin: 24px 0; }
-
-    .trust-quote-stars { color: var(--bronze); font-size: 12px; letter-spacing: 2px; margin-bottom: 10px; }
-    .trust-quote { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--dark2); line-height: 1.55; margin-bottom: 14px; position: relative; padding-left: 18px; }
-    .trust-quote::before { content: '“'; position: absolute; left: -2px; top: -10px; font-size: 40px; color: var(--bronze); opacity: 0.4; line-height: 1; font-family: var(--serif); }
-    .trust-quote-author { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); letter-spacing: 0.04em; }
-    .trust-quote-avatar {
-      width: 28px; height: 28px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--bronze), #d4a574);
-      color: #fff; display: grid; place-items: center;
-      font-family: var(--serif); font-size: 13px; font-weight: 500;
+    @media (min-width: 901px) { .nav-inner { gap: 20px; } }
+    @media (max-width: 900px) { .nav-inner { gap: 8px; } .lang-switch { margin-left: auto; margin-right: 4px; } .lang-switch a { padding: 12px 6px; } }
+    @media (max-width: 1024px) { .book-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 768px) {
+      .hero { min-height: 0; }
+      .hero-media { width: 100%; }
+      .hero-media::after { background: linear-gradient(0deg, #1e1c1a 1%, rgba(30,28,26,.86) 22%, rgba(30,28,26,.25) 44%, rgba(30,28,26,0) 60%); }
+      .hero-photo { object-position: 50% 0; }
+      .hero-inner { padding: min(80vw, 420px) 20px 26px; }
+      h1 { font-size: clamp(38px, 11vw, 54px); }
+      .hero-sub { font-size: 16px; margin-bottom: 20px; }
+      .hero-actions a { flex: 1 1 150px; justify-content: center; padding-left: 14px; padding-right: 14px; }
+      .hero-ctl { margin-top: 16px; gap: 6px; } .hero-inner .hero-tabs { gap: 12px; } .hero-tabs button { gap: 7px; }
+      .hero-tabs img { width: 46px; height: 46px; }
+      .hero-ctl { flex-wrap: nowrap; padding-top: 14px; } .hero-arrows [data-step] { display: none; }
+      .ai-tag { right: 12px; top: 72px; }
+      .hero-media { bottom: auto; aspect-ratio: 3 / 4; } .hero-rating { display: none; }
+      .watch { top: 8px; right: 8px; padding: 0 10px; }
+      #film { width: 100vw; height: 100dvh; border-radius: 0; }
+      .footer-cta { padding: 96vw 20px 56px; } .footer-cta::before { bottom: auto; height: calc(133.4vw + 1px); background: linear-gradient(0deg, #241c18 0%, rgba(36,28,24,.8) 25%, rgba(36,28,24,0) 55%); }
+      .closing { width: 100%; height: auto; aspect-ratio: 3 / 4; -webkit-mask-image: linear-gradient(#000 50%, transparent 92%); mask-image: linear-gradient(#000 50%, transparent 92%); } .footer-cta .ai-tag { top: 12px; }
+      .facts { grid-template-columns: 1fr 1fr; gap: 20px 16px; padding: 26px 20px; }
+      .emblem { width: 190px; height: 190px; right: -70px; top: -40px; }
+      .book-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .book-card { grid-template-columns: 1fr; }
+      .book-card .book-name, .book-card .book-meta { padding: 0 12px; }
+      .book-go { grid-column: 1; grid-row: auto; margin: 8px 12px 0; text-align: center; }
+      .gp-grid { gap: 8px; } .gp { height: 170px; } .gp.wide { grid-column: span 6; height: 210px; }
     }
-    .trust-quote-author b { color: var(--dark2); font-weight: 500; }
-
-    /* ─ Refined badges ─ */
-    .hero-badges {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
-      border-top: 1px solid rgba(183,135,70,0.2);
-      padding-top: 32px; margin-top: 8px;
+    /* picture cards and studio section */
+    .book-bg { background: linear-gradient(105deg, #f6ecdd, #fffdf9 55%, #fbf4ea); }
+    .book-card { border: 0; border-radius: 0; background: none; overflow: visible; padding-bottom: 0; align-content: start; }
+    .book-card .pic { grid-column: 1 / -1; display: block; overflow: hidden; border-radius: 14px; aspect-ratio: 4 / 5; margin-bottom: 10px; background: #e8dccb; }
+    .book-card .pic img { width: 100%; height: 100%; aspect-ratio: auto; margin: 0; display: block; }
+    .book-name { padding-left: 0; font: 500 24px/1.2 var(--serif); } .book-meta { padding-left: 0; font-size: 14px; } .book-go { margin-right: 0; }
+    .book-grid { gap: 34px 20px; } .ai-note { font-size: 13px; color: var(--muted); }
+    .studio-split { display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 0; background: #241c18; text-align: left; } .studio-split::before { display: none; }
+    .studio-pic { position: relative; height: 560px; overflow: hidden; } .studio-pic .ai-tag { top: 14px; right: auto; left: 16px; }
+    .studio { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; } video.studio { opacity: 0; transition: opacity .6s; } video.studio.on { opacity: 1; }
+    .studio-split .offer-banner-inner { max-width: 560px; padding: 56px 48px; } .studio-split h2 { font-size: clamp(34px, 4vw, 54px); line-height: 1.1; } .studio-split p { color: rgba(255,255,255,.8); }
+    @media (max-width: 768px) {
+      .book-card .book-name, .book-card .book-meta { padding: 0; } .book-name { font-size: 21px; } .book-meta { font-size: 13px; } .book-go { margin: 8px 0 0; } .book-grid { gap: 26px 12px; } .book-card { grid-template-rows: auto auto 1fr auto; }
+      .hero-tabs button:not(.on) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      .studio-split { grid-template-columns: 1fr; } .studio-pic { height: 108vw; } .studio-split .offer-banner-inner { padding: 36px 20px 52px; }
     }
-    .hero-badge {
-      padding: 0 24px; text-align: center;
-      border-right: 1px solid rgba(183,135,70,0.15);
-      position: relative;
-    }
-    .hero-badge:first-child { padding-left: 0; text-align: left; }
-    .hero-badge:last-child { border-right: none; padding-right: 0; }
-    .hero-badge-stars { color: var(--bronze); font-size: 13px; letter-spacing: 2px; margin-bottom: 4px; }
-    .hero-badge-num { font-family: var(--serif); font-size: 38px; font-weight: 500; color: var(--dark2); line-height: 1; margin-bottom: 8px; letter-spacing: -0.01em; }
-    .hero-badge-num em { color: var(--bronze); font-style: normal; }
-    .hero-badge-label { font-size: 11px; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; }
-
-    @media (max-width: 1024px) {
-      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
-      .hero-right { max-width: 480px; }
-    }
-    @media(max-width:768px) {
-      .hero { padding: 110px 20px 64px; }
-      h1 { font-size: clamp(40px, 11vw, 56px); white-space: normal; }
-      .hero-actions { gap: 10px; }
-      .hero-action-mob-hide { display: none; }
-      .hero-badges { grid-template-columns: repeat(2, 1fr); gap: 24px 0; padding-top: 28px; justify-items: center; }
-      .hero-badge { border-right: none; padding: 0; text-align: center; }
-      .hero-badge:first-child { text-align: center; padding-left: 0; }
-      .hero-deco { display: none; }
-      .trust-card { padding: 28px 24px; border-radius: 22px; }
-      .trust-rating-num { font-size: 60px; }
-    }
+    @media (prefers-reduced-motion: reduce) { .hero-photo.on, .closing, .film-stage img.on, #film[open] { animation: none; } *, *::before { transition: none !important; } }
 
     /* ── SERVICES ── */
     .services-bg { background: var(--white); }
@@ -311,7 +286,6 @@
       .gallery-item:first-child { grid-row: span 1; }
     }
   </style>
-  <script src="assets/js/lucide.min.js" defer></script>
 </head>
 <body>
 <a href="#main-content" class="skip-link" style="position:absolute;top:-40px;left:0;background:var(--bronze,#b78746);color:#fff;padding:8px 16px;z-index:10000;border-radius:0 0 8px 0;font-size:14px;transition:top 0.2s;text-decoration:none;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
@@ -320,7 +294,7 @@
   <div class="nav-bar">
     <div class="nav-inner">
       <a href="index.html" class="logo" aria-label="Charmed Family Salon - Home">
-        <img src="Images/Logo/Coloured.webp" alt="Charmed Family Salon" width="214" height="48"
+        <img src="Images/home/logo.webp" alt="Charmed Family Salon" width="214" height="48"
              onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
         <span class="logo-fallback">Charmed</span>
       </a>
@@ -328,23 +302,24 @@
         <a href="index.html" data-nav="home">Home</a>
         <a href="about.html" data-nav="about">About</a>
         <div class="nav-item">
-          <a href="services.html" data-nav="services">Services <span class="caret" aria-hidden="true"><i data-lucide="chevron-down" class="caret-icon"></i></span></a>
+          <a href="services.html" data-nav="services">Services <span class="caret" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down caret-icon" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
           <div class="dropdown" role="menu">
-            <a href="services.html#mens" role="menuitem"><span aria-hidden="true"><i data-lucide="user"></i></span><div><strong>Men's Grooming</strong><em>Haircut · Beard · Shave</em></div></a>
-            <a href="services.html#hair" role="menuitem"><span aria-hidden="true"><i data-lucide="scissors"></i></span><div><strong>Hair Services</strong><em>Cut · Colour · Keratin</em></div></a>
-            <a href="services.html#skin" role="menuitem"><span aria-hidden="true"><i data-lucide="sparkles"></i></span><div><strong>Skin Care</strong><em>Facial · Cleanup · Wax</em></div></a>
-            <a href="services.html#makeup" role="menuitem"><span aria-hidden="true"><i data-lucide="wand-2"></i></span><div><strong>Makeup</strong><em>Party · Reception</em></div></a>
+            <a href="services.html#mens" role="menuitem"><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><strong>Men's Grooming</strong><em>Haircut · Beard · Shave</em></div></a>
+            <a href="services.html#hair" role="menuitem"><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scissors" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span><div><strong>Hair Services</strong><em>Cut · Colour · Keratin</em></div></a>
+            <a href="services.html#skin" role="menuitem"><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></span><div><strong>Skin Care</strong><em>Facial · Cleanup · Wax</em></div></a>
+            <a href="services.html#makeup" role="menuitem"><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wand-2" aria-hidden="true"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></svg></span><div><strong>Makeup</strong><em>Party · Reception</em></div></a>
             
-            <a href="services.html#bridal" role="menuitem"><span aria-hidden="true"><i data-lucide="heart"></i></span><div><strong>Bridal &amp; Groom</strong><em>Full packages</em></div></a>
+            <a href="services.html#bridal" role="menuitem"><span aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><div><strong>Bridal &amp; Groom</strong><em>Full packages</em></div></a>
           </div>
         </div>
         <a href="gallery.html" data-nav="gallery">Gallery</a>
         <a href="contact.html" data-nav="contact">Contact</a>
       </nav>
       <div class="header-actions">
-        <a href="tel:+918981965553" class="header-call" aria-label="Call us"><i data-lucide="phone"></i></a>
-        <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="header-cta" target="_blank" rel="noopener">Book Now</a>
+        <a href="tel:+918981965553" class="header-call" aria-label="Call us"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+        <a href="#book" class="header-cta">Book Now</a>
       </div>
+      <div class="lang-switch" role="group" aria-label="Language"><a href="/" lang="en" hreflang="en" class="on" aria-current="true">EN</a><a href="bangla.html" lang="bn" hreflang="bn">বাংলা</a></div>
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="mobile-drawer" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -355,8 +330,8 @@
 <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
 <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
   <div class="drawer-head">
-    <a href="index.html" class="drawer-logo"><img src="Images/Logo/Coloured.webp" alt="Charmed Family Salon" width="178" height="40"></a>
-    <button class="drawer-close" id="drawer-close" aria-label="Close menu"><i data-lucide="x"></i></button>
+    <a href="index.html" class="drawer-logo"><img src="Images/home/logo.webp" alt="Charmed Family Salon" width="178" height="40"></a>
+    <button class="drawer-close" id="drawer-close" aria-label="Close menu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
   </div>
   <nav class="drawer-nav" aria-label="Mobile menu links">
     <a href="index.html" data-nav="home">Home</a>
@@ -368,8 +343,8 @@
   <div class="drawer-section">
     <h4>Quick Book</h4>
     <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="drawer-cta-wa" target="_blank" rel="noopener"><img src="assets/icons/wa.svg" class="wa-img" width="22" height="22" alt="" aria-hidden="true" loading="lazy"> WhatsApp</a>
-    <a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="drawer-cta-call"><i data-lucide="calendar"></i> Book Online</a>
-    <a href="tel:+918981965553" class="drawer-cta-call"><i data-lucide="phone"></i> Call +91 89819 65553</a>
+    <a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="drawer-cta-call"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> Book Online</a>
+    <a href="tel:+918981965553" class="drawer-cta-call"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call +91 89819 65553</a>
   </div>
   <div class="drawer-section">
     <h4>Visit Us</h4>
@@ -386,11 +361,54 @@
 </aside>
 
 <main id="main-content">
+<!-- HERO -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-photo on" data-v="Images/home/hair" src="Images/home/hair-900.webp" srcset="Images/home/hair-600.webp 480w, Images/home/hair-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="900" height="1200" fetchpriority="high" alt="">
+    <img class="hero-photo" data-v="Images/home/skin" data-src="Images/home/skin-900.webp" data-srcset="Images/home/skin-600.webp 480w, Images/home/skin-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="900" height="1200" alt="">
+    <img class="hero-photo" data-v="Images/home/men" data-src="Images/home/men-900.webp" data-srcset="Images/home/men-600.webp 480w, Images/home/men-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="900" height="1200" alt="">
+    <img class="hero-photo" data-v="Images/home/bride" data-src="Images/home/bride-900.webp" data-srcset="Images/home/bride-600.webp 480w, Images/home/bride-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="600" height="800" alt="">
+  </div>
+  <span class="ai-tag" id="hero-ai">AI model</span>
+  <div class="hero-inner">
+    <a class="hero-offer" id="xmas-strip" href="#xmas-offer" hidden><b>20% off</b> bills above ₹1,000 · till 5 Jan</a>
+    <div class="hero-status-pill" aria-label="Availability">
+      <span class="pulse" aria-hidden="true"></span>
+      <span id="hero-status-text">Open 7 days · 10 AM – 9 PM</span>
+    </div>
+    <h1>Your neighbourhood<br>salon, <em>elevated.</em></h1>
+    <p class="hero-sub">Hair, grooming, skin &amp; bridal for men, women and kids, all under one roof in Garia.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="btn-primary" target="_blank" rel="noopener"><img src="assets/icons/wa.svg" class="wa-img" width="22" height="22" alt="" aria-hidden="true"> Book on WhatsApp</a>
+      <a href="#book" class="btn-ghost"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> Book Online</a>
+    </div>
+    <a class="hero-rating" href="#reviews"><b>4.8</b> <span class="hero-stars" aria-hidden="true">★★★★★</span> <span>470+ Google reviews</span></a>
+    <div class="hero-ctl">
+      <div class="hero-tabs" role="group" aria-label="Photos">
+        <button type="button" class="on" aria-pressed="true" data-a="Your neighbourhood" data-b="salon," data-c="elevated."><img src="Images/home/thumb-hair.webp" width="56" height="56" alt=""><span>Hair</span></button>
+        <button type="button" aria-pressed="false" data-a="Skin that" data-b="" data-c="glows."><img src="Images/home/thumb-skin.webp" width="56" height="56" alt=""><span>Skin</span></button>
+        <button type="button" aria-pressed="false" data-a="Sharp cuts," data-b="" data-c="clean finish."><img src="Images/home/thumb-men.webp" width="56" height="56" alt=""><span>Men</span></button>
+        <button type="button" aria-pressed="false" data-a="Dressed for" data-b="" data-c="the occasion."><img src="Images/home/thumb-occasion.webp" width="56" height="56" alt=""><span>Bridal</span></button>
+      </div>
+      <div class="hero-arrows">
+        <button type="button" data-step="-1" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" class="hero-pause" aria-label="Pause photos" data-play="Play photos" data-pause="Pause photos"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="i-play" d="M8 5v14l11-7z"/></svg></button>
+        <button type="button" data-step="1" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="facts" aria-label="At a glance">
+  <div><b data-to="4.8">4.8</b><span>Google rating</span></div>
+  <div><b data-to="470" data-suf="+">470+</b><span>Google reviews</span></div>
+  <div><b data-to="7">7</b><span>days a week, 10 AM – 9 PM</span></div>
+  <div><b>24/7</b><span>online booking</span></div>
+</section>
 <template id="festive-2026">
   <a href="https://wa.me/918981965553?text=Hi%2C%20I%27d%20like%20to%20book%20the%20Christmas%20and%20New%20Year%20offer." style="display:block;background:#720e1b" target="_blank" rel="noopener">
     <picture>
       <source media="(max-width: 640px)" srcset="/Images/offers/festive-2026-mobile.webp" width="1080" height="1350">
-      <img src="/Images/offers/festive-2026-wide.webp" width="1640" height="720" fetchpriority="high" style="display:block;width:100%;max-width:1180px;height:auto;margin:auto" alt="Christmas &amp; New Year offer. 20% off bills above ₹1,000 from 20 December 2026 to 5 January 2027. Not valid with packages or other offers. Terms apply. Book on WhatsApp at +91 89819 65553.">
+      <img src="/Images/offers/festive-2026-wide.webp" width="1640" height="720" loading="lazy" decoding="async" style="display:block;width:100%;max-width:1180px;height:auto;margin:auto" alt="Christmas &amp; New Year offer. 20% off bills above ₹1,000 from 20 December 2026 to 5 January 2027. Not valid with packages or other offers. Terms apply. Book on WhatsApp at +91 89819 65553.">
     </picture>
   </a>
 </template>
@@ -399,72 +417,41 @@
     if (Date.now() >= Date.parse('2027-01-06T00:00:00+05:30')) return;
     const template = document.getElementById('festive-2026');
     const banner = template.content.firstElementChild.cloneNode(true);
-    const header = document.getElementById('site-header');
-    function positionBanner() {
-      if (!header.classList.contains('scrolled')) banner.style.marginTop = header.offsetHeight + 'px';
-    }
-    positionBanner();
-    window.addEventListener('resize', positionBanner);
+    banner.id = 'xmas-offer';
     template.replaceWith(banner);
+    document.getElementById('xmas-strip').hidden = false;
   })();
 </script>
-<!-- HERO -->
-<section class="hero" aria-label="Hero">
-  <div class="hero-line" aria-hidden="true"></div>
-  <div class="hero-deco" aria-hidden="true">Charmed</div>
-  <div class="hero-inner">
-    <div class="hero-left">
-      <div class="hero-status-pill animate" aria-label="Availability">
-        <span class="pulse" aria-hidden="true"></span>
-        <span id="hero-status-text">Open now · 10 AM – 9 PM</span>
+<!-- BOOK ONLINE -->
+<section class="book-bg" id="book" aria-label="Book online">
+  <div class="emblem" aria-hidden="true"><i style="--t:0deg"></i><i style="--t:15deg"></i><i style="--t:30deg"></i><i style="--t:45deg"></i><i style="--t:60deg"></i><i style="--t:75deg"></i><i style="--t:90deg"></i><i style="--t:105deg"></i><i style="--t:120deg"></i><i style="--t:135deg"></i><i style="--t:150deg"></i><i style="--t:165deg"></i></div>
+  <div class="section-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-label">Book Online</div>
+        <h2>Tap a service, <em>pick your time.</em></h2>
       </div>
-      <h1 class="animate delay-1">Your neighbourhood<br>salon, <em>elevated.</em></h1>
-      <p class="hero-sub animate delay-2">Hair, grooming, skin &amp; bridal — for men, women and kids, all under one roof. Trusted by 2,000+ clients across South Kolkata.</p>
-      <div class="hero-actions animate delay-3">
-        <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="btn-primary hero-action-mob-hide" target="_blank" rel="noopener"><img fetchpriority="high" loading="eager" src="assets/icons/wa.svg" class="wa-img" width="22" height="22" alt="" aria-hidden="true" loading="lazy"> Book on WhatsApp</a>
-        <a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-ghost"><i data-lucide="calendar"></i> Book Online</a>
-        <a href="services.html" class="btn-ghost">See All Services <i data-lucide="arrow-right"></i></a>
-      </div>
-      <div class="hero-reassure animate delay-3">
-        <span class="dot" aria-hidden="true"></span>
-        <span>Walk-ins welcome · Usually replies in minutes on WhatsApp</span>
-      </div>
-      <div class="hero-badges animate delay-4">
-        <div class="hero-badge">
-          <div class="hero-badge-num">2,000<em>+</em></div>
-          <div class="hero-badge-label">Happy Clients</div>
-        </div>
-        <div class="hero-badge">
-          <div class="hero-badge-num">7 <em>days</em></div>
-          <div class="hero-badge-label">Open Every Week</div>
-        </div>
-      </div>
+      <p class="section-desc">Choose your stylist and a free slot. Book any time, day or night. No account needed.</p>
+      <p class="ai-note">Card pictures show AI models. Photos of our own work are below.</p>
     </div>
-    <aside class="hero-right animate delay-2" aria-label="Client trust">
-      <div class="trust-card">
-        <div class="trust-card-head">
-          <span class="trust-card-label">Verified Reviews</span>
-          <span class="trust-card-google" aria-label="Google">
-            <span class="trust-card-g" aria-hidden="true"><span class="b">G</span><span class="r">o</span><span class="y">o</span><span class="b">g</span><span class="gr">l</span><span class="r">e</span></span>
-          </span>
-        </div>
-        <div class="trust-rating-row">
-          <div class="trust-rating-num">4.8</div>
-          <div>
-            <div class="trust-stars" aria-hidden="true">★★★★★</div>
-            <div class="trust-rating-out">out of 5.0</div>
-          </div>
-        </div>
-        <div class="trust-reviews">Based on <b>470+ Google reviews</b> from real clients</div>
-        <div class="trust-divider"></div>
-        <div class="trust-quote-stars" aria-hidden="true">★★★★★</div>
-        <p class="trust-quote">Had a wonderful experience at this salon. The staff were polite and professional, the place was clean and hygienic, and they listened carefully to what I wanted. I'm extremely happy with the final result.</p>
-        <div class="trust-quote-author">
-          <span class="trust-quote-avatar" aria-hidden="true">S</span>
-          <span><b>Samapti Giri</b> · Verified Google review</span>
-        </div>
-      </div>
-    </aside>
+    <div class="book-tabs" role="group" aria-label="Filter services">
+      <button type="button" data-f="all" class="on" aria-pressed="true">All</button><button type="button" data-f="men" aria-pressed="false">Men</button><button type="button" data-f="women" aria-pressed="false">Women</button><button type="button" data-f="kids" aria-pressed="false">Kids</button><button type="button" data-f="skin" aria-pressed="false">Skin &amp; care</button>
+    </div>
+    <div class="book-grid">
+      <div class="book-card" data-cat="men"><span class="pic"><img src="Images/home/c-men.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Men's haircut</span><span class="book-meta"><b>₹200</b> · 45 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=436fe43d-baba-4360-ace5-6699ea527edb&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="men" data-n="4"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:14</span></button></div>
+      <div class="book-card" data-cat="women"><span class="pic"><img src="Images/home/c-women.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Women's haircut</span><span class="book-meta"><b>₹300</b> · 30 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=f9bfd982-b87a-4495-806e-769e9fe632be&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="women" data-n="4"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:14</span></button></div>
+      <div class="book-card" data-cat="women"><span class="pic"><img src="Images/home/c-colour.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Global hair colour</span><span class="book-meta"><b>from ₹2,500</b> · 90 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=0e05d587-67a8-4c91-9fe9-ba6ebe4ae50e&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="colour" data-n="3"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:12</span></button></div>
+      <div class="book-card" data-cat="women"><span class="pic"><img src="Images/home/c-keratin.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Keratin</span><span class="book-meta"><b>Price by hair length</b> · 150 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?utm_source=website">Book</a><button type="button" class="watch" data-set="keratin" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="women"><span class="pic"><img src="Images/home/c-hairspa.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Women's hair spa</span><span class="book-meta"><b>from ₹1,000</b> · 45 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=0c9493f2-0b9c-4d71-a40a-1492f3a74683&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="hairspa" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="skin"><span class="pic"><img src="Images/home/c-facial.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Facial</span><span class="book-meta"><b>from ₹1,000</b> · 60 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=c2718a7e-e396-46d2-97d1-d8753e9ef192&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="facial" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="women"><span class="pic"><img src="Images/home/c-bridal.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Bridal makeup</span><span class="book-meta"><b>₹10,000</b> · 90 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=15e70aea-1035-4698-95ff-6bcb1af4da35&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="bridal" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="men"><span class="pic"><img src="Images/home/c-beard.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Shave or beard trim</span><span class="book-meta"><b>₹100</b> · 30 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=d43ea59b-86e2-47e8-b364-bb92dd9db13e&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="beard" data-n="4"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:13</span></button></div>
+      <div class="book-card" data-cat="skin"><span class="pic"><img src="Images/home/c-cleanup.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Clean-up</span><span class="book-meta"><b>from ₹700</b> · 60 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=5abf7101-b65d-44d6-b703-1507629fb985&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="cleanup" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="skin"><span class="pic"><img src="Images/home/c-pedicure.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Express pedicure</span><span class="book-meta"><b>₹500</b> · 45 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=39c38118-627f-452c-a607-eed7823d6101&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="pedicure" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="kids"><span class="pic"><img src="Images/home/c-boys.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Boys' haircut</span><span class="book-meta"><b>₹200</b> · 40 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=f5694b0f-e9e9-4150-9663-f72b2ca2006a&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="boys" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+      <div class="book-card" data-cat="kids"><span class="pic"><img src="Images/home/c-girls.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Girls' haircut</span><span class="book-meta"><b>₹300</b> · 30 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=03d53d90-6209-4d7a-bb9f-f85413560ce8&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="girls" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
+    </div>
+    <div style="text-align:center;margin-top:32px"><a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-primary">See every service online <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
   </div>
 </section>
 
@@ -483,19 +470,19 @@
         <span class="audience-tag" style="color:var(--bronze)">For Him</span>
         <h3>Men's <em>Grooming</em></h3>
         <p>Sharp haircuts, beard styling, clean shaves, men's facials, hair colour and head massages — done right.</p>
-        <span class="audience-link">View Men's Menu <i data-lucide="arrow-right"></i></span>
+        <span class="audience-link">View Men's Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a href="services.html#hair" class="audience-card">
         <span class="audience-tag">For Her</span>
         <h3>Women's <em>Beauty</em></h3>
         <p>Hair, skin, makeup and bridal — premium treatments by trained stylists using top brands.</p>
-        <span class="audience-link">View Women's Menu <i data-lucide="arrow-right"></i></span>
+        <span class="audience-link">View Women's Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a href="services.html#hair" class="audience-card">
         <span class="audience-tag">For Kids</span>
         <h3>Kids' <em>Cuts</em></h3>
         <p>Gentle, patient haircuts for children of all ages — making every kid's first chair a happy one.</p>
-        <span class="audience-link">View Kids' Menu <i data-lucide="arrow-right"></i></span>
+        <span class="audience-link">View Kids' Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
     </div>
   </div>
@@ -537,7 +524,7 @@
     <p style="text-align:center;margin:28px auto 0;max-width:680px;color:var(--muted);font-size:14px;line-height:1.7;"><b style="color:var(--dark2)">Getting married?</b> See our <a href="wedding-packages-garia.html" style="color:var(--bronze);font-weight:500;">Wedding Season Packages for bride, groom &amp; couples</a>, from ₹999. Valid till March 2027, T&amp;C apply.</p>
     <p style="text-align:center;margin:28px auto 0;max-width:680px;color:var(--muted);font-size:14px;line-height:1.7;">Planning appointments for more than one family member? See our <a href="family-salon-offer-garia.html" style="color:var(--bronze);font-weight:500;">family salon guide for hair, grooming, skin and makeup services</a>.</p>
     <div style="text-align:center; margin-top:48px;">
-      <a href="services.html" class="btn-primary">View Full Menu with Prices <i data-lucide="arrow-right"></i></a>
+      <a href="services.html" class="btn-primary">View Full Menu with Prices <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
 </section>
@@ -549,7 +536,7 @@
       <div class="section-label">For Him</div>
       <h2>A proper <em>barber chair</em>,<br>without the wait.</h2>
       <p>Sharp cuts, sharper finish. Whether it's a weekly tidy-up or a full grooming reset before a big day — our trained barbers know the difference between "trim the sides" and a proper fade.</p>
-      <a href="services.html#mens" class="btn-outline" style="border-color:var(--bronze);color:var(--gold-accent);">Explore Men's Menu <i data-lucide="arrow-right"></i></a>
+      <a href="services.html#mens" class="btn-outline" style="border-color:var(--bronze);color:var(--gold-accent);">Explore Men's Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
     <ul class="mens-features" aria-label="Men's services available">
       <li>Haircut &amp; Styling</li>
@@ -565,12 +552,13 @@
 </section>
 
 <!-- OFFER BANNER -->
-<div class="offer-banner">
+<div class="offer-banner studio-split">
+  <div class="studio-pic"><img class="studio" src="Images/home/studio.webp" width="720" height="960" loading="lazy" decoding="async" alt=""><span class="ai-tag">AI model</span></div>
   <div class="offer-banner-inner">
     <h2>Get <em>10% Off</em> on Your First Visit</h2>
     <p>Mention this offer when you walk in or book via WhatsApp. Valid for all services — men, women and kids.</p>
     <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20claim%20the%2010%25%20first%20visit%20offer%20at%20Charmed%20Salon" class="btn-outline" target="_blank" rel="noopener" style="border-color:rgba(255,255,255,0.4);color:#fff;">
-      Claim Offer on WhatsApp <i data-lucide="arrow-right"></i>
+      Claim Offer on WhatsApp <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
     </a>
   </div>
 </div>
@@ -583,6 +571,8 @@
     <p class="section-desc" style="margin: 0 auto 40px; text-align:center;">
       From the salon floor to stunning transformations — see what makes Charmed special.
     </p>
+
+    <div class="gp-grid"><a href="gallery.html" class="gp wide"><img src="Images/home/g-salon.webp" width="800" height="600" loading="lazy" decoding="async" alt="Inside Charmed Family Salon, Garia"></a><a href="gallery.html" class="gp "><img src="Images/home/g-hair.webp" width="500" height="600" loading="lazy" decoding="async" alt="Smooth straight hair after treatment"></a><a href="gallery.html" class="gp "><img src="Images/home/g-men.webp" width="500" height="600" loading="lazy" decoding="async" alt="Men's haircut, back view"></a><a href="gallery.html" class="gp "><img src="Images/home/g-colour.webp" width="500" height="600" loading="lazy" decoding="async" alt="Coloured and styled hair"></a><a href="gallery.html" class="gp wide"><img src="Images/home/g-team.webp" width="800" height="600" loading="lazy" decoding="async" alt="The Charmed team at the salon"></a></div>
 
     <!-- Category quick-links -->
     <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:36px;">
@@ -617,7 +607,7 @@
 </section>
 
 <!-- TESTIMONIALS -->
-<section class="testimonials-bg">
+<section class="testimonials-bg" id="reviews">
   <div class="section-inner">
     <div class="section-label">Client Reviews</div>
     <h2>What Our Clients <em>Say</em></h2>
@@ -657,8 +647,8 @@
       </div>
     </div>
     <div style="text-align:center; margin-top:48px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-      <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="btn-primary" target="_blank" rel="noopener">Read More on Google <i data-lucide="external-link"></i></a>
-      <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="btn-outline" target="_blank" rel="noopener" style="border-color:var(--bronze);color:var(--dark2);">Leave a Review <i data-lucide="star"></i></a>
+      <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="btn-primary" target="_blank" rel="noopener">Read More on Google <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="btn-outline" target="_blank" rel="noopener" style="border-color:var(--bronze);color:var(--dark2);">Leave a Review <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></a>
     </div>
   </div>
 </section>
@@ -695,6 +685,8 @@
 
 <!-- PRE-FOOTER CTA -->
 <section class="footer-cta" aria-label="Booking call to action">
+  <img class="closing" src="Images/home/closing.webp" width="720" height="960" loading="lazy" decoding="async" alt="">
+  <span class="ai-tag">AI model</span>
   <div class="footer-cta-inner">
     <div>
       <div class="section-label">Stay Charmed</div>
@@ -703,14 +695,22 @@
     </div>
     <div class="footer-cta-actions">
       <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="btn-light" target="_blank" rel="noopener"><img src="assets/icons/wa-green.svg" class="wa-img" width="22" height="22" alt="" aria-hidden="true" loading="lazy"> WhatsApp Booking</a>
-      <a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-clear"><i data-lucide="calendar"></i> Book Online</a>
-      <a href="tel:+918981965553" class="btn-clear"><i data-lucide="phone"></i> Call Us</a>
+      <a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-clear"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg> Book Online</a>
+      <a href="tel:+918981965553" class="btn-clear"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Us</a>
     </div>
   </div>
 </section>
 
 <!-- FOOTER -->
 </main>
+<dialog id="film" aria-labelledby="film-name">
+  <div class="film-stage"></div>
+  <span class="ai-tag" id="film-ai" hidden>AI model</span>
+  <div class="film-bars" aria-hidden="true"></div>
+  <button type="button" class="film-x" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="film-info"><div><strong id="film-name"></strong><span id="film-meta"></span></div><a class="btn-primary" id="film-book" href="#">Book</a></div>
+  <div class="film-nav"><button type="button" data-go="-1" aria-label="Previous photo"></button><button type="button" data-go="1" aria-label="Next photo"></button></div>
+</dialog>
 <footer>
   <div class="footer-main">
     <div class="footer-brand">
@@ -759,11 +759,11 @@
     <div class="footer-col">
       <h4>Visit Us</h4>
       <ul class="footer-info">
-        <li><i data-lucide="map-pin"></i> 259, Anandapally Ln, Mahamaya Tala, Garia, Kolkata – 700084</li>
-        <li><i data-lucide="phone"></i> <a href="tel:+918981965553">+91 89819 65553</a></li>
-        <li><i data-lucide="clock"></i> Mon–Sun · 10AM – 9PM</li>
+        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> 259, Anandapally Ln, Mahamaya Tala, Garia, Kolkata – 700084</li>
+        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+918981965553">+91 89819 65553</a></li>
+        <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Mon–Sun · 10AM – 9PM</li>
       </ul>
-      <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="footer-directions" target="_blank" rel="noopener">Get Directions <i data-lucide="arrow-right"></i></a>
+      <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="footer-directions" target="_blank" rel="noopener">Get Directions <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
   
@@ -780,13 +780,115 @@
 </footer>
 
 <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="wa-float" target="_blank" rel="noopener" aria-label="Book on WhatsApp"><img src="assets/icons/wa.svg" class="wa-img" width="26" height="26" alt="" aria-hidden="true" loading="lazy"></a>
-<button class="scroll-top" id="scroll-top" aria-label="Scroll to top" type="button"><i data-lucide="arrow-up"></i></button>
+<button class="scroll-top" id="scroll-top" aria-label="Scroll to top" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
 
-<script src="assets/js/site.js?v=3" defer></script>
+<script>
+  (function () {
+    var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, root = document.documentElement;
+    var hero = document.querySelector('.hero'), h1 = hero.querySelector('h1'), pause = hero.querySelector('.hero-pause');
+    var ph = [].slice.call(hero.querySelectorAll('.hero-photo')), tb = [].slice.call(hero.querySelectorAll('.hero-tabs button')), cur = 0, timer, x0 = null;
+    function load(i) { var p = ph[i]; if (p.dataset.src) { p.srcset = p.dataset.srcset; p.src = p.dataset.src; delete p.dataset.src; } }
+    function show(i) {
+      i = (i + ph.length) % ph.length; if (i === cur) return; load(i); cur = i;
+      ph.forEach(function (p, k) { p.classList.toggle('on', k === i); }); ai.hidden = !ph[i].dataset.v; if (vids[i]) vids[i].currentTime = 0;
+      tb.forEach(function (b, k) { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); });
+      h1.style.minHeight = h1.offsetHeight + 'px';
+      var d = tb[i].dataset, em = document.createElement('em'); em.textContent = d.c; h1.textContent = d.a; h1.appendChild(document.createElement('br'));
+      if (d.b) h1.appendChild(document.createTextNode(d.b + ' ')); h1.appendChild(em);
+      if (!calm && h1.animate) h1.animate([{ transform: 'translate3d(0,11px,0)', opacity: .42 }, { transform: 'none', opacity: 1 }], { duration: 540, easing: 'cubic-bezier(.16,.75,.27,1)' });
+      run();
+    }
+    var on = !calm, live = false, seen = true, vids = [], ai = document.getElementById('hero-ai');
+    var still = calm || (navigator.connection && navigator.connection.saveData), size = matchMedia('(max-width: 768px)').matches ? '-m.mp4' : '-d.mp4';
+    function clip(i) {
+      if (still || !ph[i].dataset.v) return null;
+      if (!vids[i]) { var v = vids[i] = document.createElement('video'); v.muted = v.defaultMuted = v.playsInline = true; v.setAttribute('playsinline', ''); v.className = 'hero-photo hero-vid'; v.src = ph[i].dataset.v + size;
+        v.addEventListener('playing', function () { if (cur === i) v.classList.add('on'); }); v.addEventListener('ended', function () { if (on && cur === i) show(cur + 1); }); ph[i].after(v); }
+      return vids[i];
+    }
+    function run() {
+      clearTimeout(timer); vids.forEach(function (v, k) { if (k !== cur) { v.pause(); v.classList.remove('on'); } });
+      var v = live ? clip(cur) : null;
+      if (!on || !live || !seen || document.hidden) { if (v) v.pause(); return; }
+      var next = function () { show(cur + 1); }; setTimeout(function () { load((cur + 1) % ph.length); }, 2500);
+      if (v) { if (v.ended) v.currentTime = 0; timer = setTimeout(next, 14000); var p = v.play(); if (p) p.catch(function () { if (on && seen && !document.hidden && vids[cur] === v) { clearTimeout(timer); timer = setTimeout(next, 6000); } }); }
+      else timer = setTimeout(next, 6000);
+    }
+    function play(x) { on = x; pause.classList.toggle('off', !on); pause.setAttribute('aria-label', on ? pause.dataset.pause : pause.dataset.play); run(); }
+    function pick(i) { live = true; show(i); }
+    tb.forEach(function (b, i) { b.addEventListener('click', function () { pick(i); }); });
+    hero.querySelectorAll('[data-step]').forEach(function (b) { b.addEventListener('click', function () { pick(cur + +b.dataset.step); }); });
+    pause.addEventListener('click', function () { play(pause.classList.contains('off')); });
+    hero.addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
+    hero.addEventListener('touchend', function (e) { if (!x0) return; var q = e.changedTouches[0], dx = q.clientX - x0.clientX; if (Math.abs(dx) > 45 && Math.abs(dx) > 1.5 * Math.abs(q.clientY - x0.clientY)) pick(cur + (dx < 0 ? 1 : -1)); x0 = null; }, { passive: true });
+    addEventListener('resize', function () { h1.style.minHeight = ''; });
+    if (calm) play(false); else {
+      window.addEventListener('load', function () { setTimeout(function () { live = true; run(); }, 3000); });
+      document.addEventListener('visibilitychange', run);
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; run(); }, { threshold: .15 }).observe(hero);
+    }
+
+    // Studio and closing clips play once each time they come into view
+    if (!still && 'IntersectionObserver' in window) ['studio', 'closing'].forEach(function (n) {
+      var cl = document.querySelector('img.' + n), cv;
+      new IntersectionObserver(function (e) {
+        if (!e[0].isIntersecting) { if (cv) cv.pause(); return; }
+        if (!cv) { cv = document.createElement('video'); cv.className = n; cv.muted = cv.defaultMuted = cv.playsInline = true; cv.setAttribute('playsinline', ''); cv.setAttribute('aria-hidden', 'true'); cv.addEventListener('playing', function () { cv.classList.add('on'); }); cv.src = 'Images/home/' + n + size; cl.after(cv); }
+        if (cv.ended) cv.currentTime = 0; var p = cv.play(); if (p) p.catch(function () {});
+      }, { threshold: .3 }).observe(cl);
+    });
+
+    // Watch buttons: a short AI-model clip (labelled), then photos of our own work
+    var film = document.getElementById('film'), stage = film.querySelector('.film-stage'), bars = film.querySelector('.film-bars'), fi = 0, fn = 0, ft, fv, fai = document.getElementById('film-ai');
+    function frame(i) {
+      clearTimeout(ft); if (i < 0) i = 0; if (i >= fn) { film.close(); return; } fi = i;
+      [].forEach.call(stage.children, function (m, k) { m.classList.toggle('on', k === i); });
+      [].forEach.call(bars.children, function (m, k) { m.className = k < i || (calm && k === i) ? 'done' : k === i ? 'run' : ''; });
+      var isV = stage.children[i] === fv; fai.hidden = !isV && fn > 1; bars.children[i].style.setProperty('--t', fn && isV && fv.duration ? fv.duration + 's' : isV ? '6s' : '2s');
+      if (fv) { if (isV) { fv.currentTime = 0; var p = fv.play(); if (p) p.catch(function () {}); } else fv.pause(); }
+      if (!calm) ft = setTimeout(function () { if (fi + 1 < fn) frame(fi + 1); }, isV ? 9000 : 2000);
+    }
+    document.querySelectorAll('.watch').forEach(function (b) { b.addEventListener('click', function () {
+      var c = b.closest('.book-card'); fn = +b.dataset.n; stage.textContent = bars.textContent = ''; fv = null;
+      if (!still) { fv = document.createElement('video'); fv.muted = fv.defaultMuted = fv.playsInline = true; fv.setAttribute('playsinline', ''); fv.poster = 'Images/home/wv-' + b.dataset.set + '.webp'; fv.src = 'Images/home/w-' + b.dataset.set + '.mp4'; fv.addEventListener('ended', function () { if (film.open && fi === 0) frame(1); }); stage.appendChild(fv); bars.appendChild(document.createElement('i')); }
+      for (var k = 1; k <= fn; k++) { var m = new Image(); m.alt = ''; m.src = 'Images/home/w-' + b.dataset.set + '-' + k + '.webp'; stage.appendChild(m); bars.appendChild(document.createElement('i')); }
+      if (!stage.firstChild) { var o = new Image(); o.alt = ''; o.src = 'Images/home/wv-' + b.dataset.set + '.webp'; stage.appendChild(o); bars.appendChild(document.createElement('i')); }
+      fn = stage.children.length; if (fv) fv.loop = fn === 1;
+      document.getElementById('film-name').textContent = c.querySelector('.book-name').textContent; document.getElementById('film-meta').textContent = c.querySelector('.book-meta').textContent; document.getElementById('film-book').href = c.querySelector('.book-go').href;
+      film.showModal(); document.body.classList.add('no-scroll'); if (vids[cur]) vids[cur].pause(); frame(0);
+    }); });
+    film.querySelector('.film-x').addEventListener('click', function () { film.close(); });
+    film.querySelectorAll('[data-go]').forEach(function (b) { b.addEventListener('click', function () { frame(fi + +b.dataset.go); }); });
+    film.addEventListener('click', function (e) { if (e.target === film) film.close(); });
+    film.addEventListener('close', function () { clearTimeout(ft); if (fv) fv.pause(); document.body.classList.remove('no-scroll'); run(); });
+
+    if (!calm && 'IntersectionObserver' in window) {
+      var count = function (el) { var to = +el.dataset.to, dec = (el.dataset.to.split('.')[1] || '').length, t0 = performance.now(); (function step(n) { var k = Math.min(1, Math.max(0, (n - t0) / 1400)); el.textContent = (to * (1 - Math.pow(1 - k, 3))).toFixed(dec) + (el.dataset.suf || ''); if (k < 1) requestAnimationFrame(step); })(t0); };
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) return; io.unobserve(e.target); e.target.classList.add('in'); e.target.querySelectorAll('[data-to]').forEach(count); }); }, { threshold: .12 });
+      var main = document.querySelector('main') || document.body;
+      main.querySelectorAll('h2').forEach(function (h) {
+        var n = 0; (function walk(node) { [].slice.call(node.childNodes).forEach(function (c) {
+          if (c.nodeType === 1) return walk(c); if (c.nodeType !== 3 || !c.data.trim()) return;
+          var f = document.createDocumentFragment(); c.data.split(/(\s+)/).forEach(function (s) { if (!s.trim()) { f.appendChild(document.createTextNode(s)); return; } var w = document.createElement('span'); w.className = 'w'; w.style.setProperty('--i', n++); w.textContent = s; f.appendChild(w); }); node.replaceChild(f, c);
+        }); })(h); io.observe(h);
+      });
+      main.querySelectorAll('.book-grid, .gp-grid, .audience-grid, .services-grid, .testimonials-grid, .why-grid').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.classList.add('rv'); c.style.setProperty('--d', (i % 4) * .09 + 's'); io.observe(c); }); });
+      main.querySelectorAll('.section-desc, .section-label').forEach(function (c) { if (!c.closest('.rv')) { c.classList.add('rv'); io.observe(c); } });
+      var fx = document.querySelector('.facts'); fx.classList.add('go'); io.observe(fx);
+      var busy = false; addEventListener('scroll', function () { if (busy) return; busy = true; requestAnimationFrame(function () { busy = false; root.style.setProperty('--drift', 1 + .06 * Math.min(1, scrollY / hero.offsetHeight)); root.style.setProperty('--spin', scrollY * .06 + 'deg'); }); }, { passive: true });
+    }
+    var fb = [].slice.call(document.querySelectorAll('.book-tabs button'));
+    fb.forEach(function (b) { b.addEventListener('click', function () {
+      fb.forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+      document.querySelectorAll('.book-card').forEach(function (c) { c.hidden = b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f; });
+    }); });
+  })();
+</script>
+<script src="assets/js/site.js?v=4" defer></script>
 <!-- MOBILE BOTTOM ACTION BAR -->
 <div class="mobile-action-bar" id="mobile-action-bar">
   <a href="tel:+918981965553" class="mob-btn-call">
-    <i data-lucide="phone"></i> Call Us
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Us
   </a>
   <a href="https://wa.me/918981965553?text=Hi%2C%20I%20want%20to%20book%20an%20appointment%20at%20Charmed%20Salon" class="mob-btn-wa" target="_blank" rel="noopener">
     <img src="assets/icons/wa.svg" class="wa-img" width="18" height="18" alt="" aria-hidden="true" loading="lazy"> Book Appointment
