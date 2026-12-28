@@ -163,4 +163,82 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   })();
 
+  // Online booking opens in a slide-up panel. The links still work on their own
+  // (new tab, no JS, old browsers).
+  (function() {
+    var BOOK = 'https://app.charmedfamilysalon.com/book';
+    var links = 'a[href^="' + BOOK + '?"], a[href="' + BOOK + '"]';
+    if (!window.HTMLDialogElement || !document.querySelector(links)) return;
+    var bn = document.documentElement.lang.indexOf('bn') === 0;
+    var T = bn ? { title: 'অ্যাপয়েন্টমেন্ট বুক করুন', full: 'পুরো পাতায় খুলুন', close: 'বন্ধ করুন', wait: 'লোড হচ্ছে…' }
+               : { title: 'Book an appointment', full: 'Open full page', close: 'Close', wait: 'Loading…' };
+    var dlg, frame, full, wait, url = '', finished = false;
+
+    function build() {
+      var css = document.createElement('style');
+      css.textContent =
+        '#booking{position:fixed;inset:auto 0 0 0;margin:0 auto;padding:0;border:0;width:100%;max-width:640px;height:92vh;height:min(92dvh,860px);max-height:none;background:#fafaf9;color:#282423;border-radius:26px 26px 0 0;overflow:hidden;box-shadow:0 -20px 60px rgba(25,20,17,.35)}' +
+        '#booking[open]{display:flex;flex-direction:column;animation:bk-up .45s cubic-bezier(.2,.8,.2,1)}' +
+        '#booking::backdrop{background:rgba(20,16,14,.6)}' +
+        '#booking .bk-grab{width:44px;height:5px;border-radius:3px;background:#d9cfc4;margin:10px auto 0;flex:none}' +
+        '#booking .bk-head{display:flex;align-items:center;gap:12px;padding:6px 12px 10px 20px;flex:none;border-bottom:1px solid #ebe3da}' +
+        '#booking h2{flex:1;margin:0;font-size:26px;line-height:1.2;color:#282423;text-align:left}' +
+        '#booking .bk-full{font-size:13px;color:#7a5a22;text-decoration:underline;white-space:nowrap;padding:12px 0}' +
+        '#booking .bk-x{width:44px;height:44px;border:0;background:none;color:#282423;font-size:28px;line-height:1;cursor:pointer;border-radius:50%;outline-offset:-4px;outline-color:#a2712e}' +
+        '#booking .bk-body{position:relative;flex:1;min-height:0}' +
+        '#booking iframe{position:absolute;inset:0;width:100%;height:100%;border:0}' +
+        '#booking .bk-wait{position:absolute;inset:0;display:grid;place-items:center;font-size:15px;color:#6b625c}' +
+        'html.bk-open{overflow:hidden}' +
+        '@keyframes bk-up{from{transform:translateY(100%)}}' +
+        '@media(max-width:480px){#booking h2{font-size:21px;white-space:nowrap}#booking .bk-full{font-size:12px}}' +
+        '@media(prefers-reduced-motion:reduce){#booking[open]{animation:none}}';
+      document.head.appendChild(css);
+      dlg = document.createElement('dialog');
+      dlg.id = 'booking';
+      dlg.setAttribute('aria-labelledby', 'bk-title');
+      dlg.innerHTML = '<div class="bk-grab"></div><div class="bk-head"><h2 id="bk-title"></h2><a class="bk-full" target="_blank" rel="noopener"></a><button type="button" class="bk-x" autofocus>&times;</button></div><div class="bk-body"><div class="bk-wait" role="status"></div></div>';
+      dlg.querySelector('h2').textContent = T.title;
+      full = dlg.querySelector('.bk-full'); full.textContent = T.full;
+      wait = dlg.querySelector('.bk-wait'); wait.textContent = T.wait;
+      var x = dlg.querySelector('.bk-x'); x.setAttribute('aria-label', T.close);
+      x.addEventListener('click', function() { dlg.close(); });
+      dlg.addEventListener('click', function(e) { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener('close', function() {
+        document.documentElement.classList.remove('bk-open');
+        if (finished) { frame.remove(); frame = null; url = ''; finished = false; }
+      });
+      document.body.appendChild(dlg);
+      window.addEventListener('message', function(e) {
+        if (frame && e.source === frame.contentWindow && e.data === 'charmed-booking-done') { finished = true; dlg.close(); }
+      });
+    }
+
+    function open(href) {
+      if (!dlg) build();
+      document.querySelectorAll('dialog[open]').forEach(function(d) { d.close(); });
+      full.href = href;
+      // Same service again: keep what the customer already filled in.
+      if (href !== url || !frame) {
+        if (frame) frame.remove();
+        url = href;
+        wait.style.display = '';
+        frame = document.createElement('iframe');
+        frame.title = T.title;
+        frame.addEventListener('load', function() { wait.style.display = 'none'; });
+        frame.src = href.replace(BOOK, BOOK + '-popup');
+        dlg.querySelector('.bk-body').appendChild(frame);
+      }
+      document.documentElement.classList.add('bk-open');
+      dlg.showModal();
+    }
+
+    document.addEventListener('click', function(e) {
+      if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest(links);
+      if (!a || a.classList.contains('bk-full')) return;
+      e.preventDefault();
+      open(a.href);
+    });
+  })();
+
 })();
