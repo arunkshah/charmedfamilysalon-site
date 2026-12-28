@@ -132,7 +132,6 @@
     .book-card:hover img, .gp:hover img { transform: scale(1.05); }
 
     .hero-photo[data-v], .hero-photo.hero-vid { transform: none; animation: none; }
-    .ai-tag { position: absolute; z-index: 3; right: 16px; top: 88px; font-size: 11px; color: rgba(255,255,255,.85); background: rgba(20,18,16,.5); padding: 3px 9px; border-radius: 99px; } .ai-tag[hidden] { display: none; }
     .hero-ctl { border-top: 1px solid rgba(255,255,255,.28); padding-top: 18px; }
     .hero-pause { border: 1px solid rgba(255,255,255,.6) !important; border-radius: 50%; }
     .book-card { position: relative; } .book-card .book-go { text-decoration: none; } .book-card .book-go::after { content: ''; position: absolute; inset: 0; }
@@ -142,12 +141,12 @@
     @keyframes emerge { from { transform: translate3d(0,14px,0) scale(.985); opacity: 0; } }
     .film-stage img, .film-stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s; } .film-stage video.on { opacity: 1; } .film-stage img.on { opacity: 1; animation: filmMove 3s linear both; }
     @keyframes filmMove { from { transform: scale(1.02); } to { transform: scale(1.1) translateY(-1%); } }
-    #film .ai-tag { top: 68px; right: 14px; } #film::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(20,16,14,.9), rgba(20,16,14,0) 38%, rgba(20,16,14,0) 80%, rgba(20,16,14,.6)); }
+    #film::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(20,16,14,.9), rgba(20,16,14,0) 38%, rgba(20,16,14,0) 80%, rgba(20,16,14,.6)); }
     .film-bars { position: absolute; z-index: 3; top: 12px; left: 14px; right: 14px; display: flex; gap: 5px; } .film-bars i { flex: 1; height: 3px; border-radius: 3px; background: rgba(255,255,255,.35); overflow: hidden; } .film-bars i::after { content: ''; display: block; height: 100%; background: #fff; transform: scaleX(0); transform-origin: left; } .film-bars .done::after { transform: none; } .film-bars .run::after { animation: fill var(--t, 2s) linear forwards; } @keyframes fill { to { transform: none; } }
     .film-x { position: absolute; z-index: 5; top: 24px; right: 8px; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; color: #fff; cursor: pointer; }
     .film-info { position: absolute; z-index: 4; left: 20px; right: 20px; bottom: 22px; display: flex; justify-content: space-between; align-items: center; gap: 14px; } .film-info strong { display: block; font: 500 26px/1.2 var(--serif); } .film-info span { font-size: 14px; }
     .film-nav { position: absolute; z-index: 2; inset: 70px 0 110px; display: flex; } .film-nav button { flex: 1; background: none; border: 0; cursor: pointer; }
-    .footer-cta { background: #241c18; padding: 175px 48px; } .footer-cta .ai-tag { top: 14px; } .footer-cta::before { z-index: 1; background: none; }
+    .footer-cta { background: #241c18; padding: 175px 48px; } .footer-cta::before { z-index: 1; background: none; }
     .footer-cta-inner { z-index: 2; } .footer-cta-inner > div:first-child { flex-basis: 100%; }
     video.closing { opacity: 0; transition: opacity .6s; animation: none; } video.closing.on { opacity: 1; }
     .closing { position: absolute; right: 0; top: 0; width: min(38%, 540px); height: 100%; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); animation: heroMove 16s ease-in-out infinite alternate; }
@@ -198,12 +197,11 @@
       .hero-ctl { margin-top: 16px; gap: 6px; } .hero-inner .hero-tabs { gap: 12px; } .hero-tabs button { gap: 7px; }
       .hero-tabs img { width: 46px; height: 46px; }
       .hero-ctl { flex-wrap: nowrap; padding-top: 14px; } .hero-arrows [data-step] { display: none; }
-      .ai-tag { right: 12px; top: 72px; }
       .hero-media { bottom: auto; aspect-ratio: 3 / 4; } .hero-rating { display: none; }
       .watch { top: 8px; right: 8px; padding: 0 10px; }
       #film { width: 100vw; height: 100dvh; border-radius: 0; }
       .footer-cta { padding: 96vw 20px 56px; } .footer-cta::before { bottom: auto; height: calc(133.4vw + 1px); background: linear-gradient(0deg, #241c18 0%, rgba(36,28,24,.8) 25%, rgba(36,28,24,0) 55%); }
-      .closing { width: 100%; height: auto; aspect-ratio: 3 / 4; -webkit-mask-image: linear-gradient(#000 50%, transparent 92%); mask-image: linear-gradient(#000 50%, transparent 92%); } .footer-cta .ai-tag { top: 12px; }
+      .closing { width: 100%; height: auto; aspect-ratio: 3 / 4; -webkit-mask-image: linear-gradient(#000 50%, transparent 92%); mask-image: linear-gradient(#000 50%, transparent 92%); }
       .facts { grid-template-columns: 1fr 1fr; gap: 20px 16px; padding: 26px 20px; }
       .emblem { width: 190px; height: 190px; right: -70px; top: -40px; }
       .book-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -217,10 +215,11 @@
     .book-card { border: 0; border-radius: 0; background: none; overflow: visible; padding-bottom: 0; align-content: start; }
     .book-card .pic { grid-column: 1 / -1; display: block; overflow: hidden; border-radius: 14px; aspect-ratio: 4 / 5; margin-bottom: 10px; background: #e8dccb; }
     .book-card .pic img { width: 100%; height: 100%; aspect-ratio: auto; margin: 0; display: block; }
+    .book-card .pic { position: relative; } .book-card .pic video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .3s; pointer-events: none; } .book-card .pic video.on { opacity: 1; }
     .book-name { padding-left: 0; font: 500 24px/1.2 var(--serif); } .book-meta { padding-left: 0; font-size: 14px; } .book-go { margin-right: 0; }
     .book-grid { gap: 34px 20px; } .ai-note { font-size: 13px; color: var(--muted); }
     .studio-split { display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 0; background: #241c18; text-align: left; } .studio-split::before { display: none; }
-    .studio-pic { position: relative; height: 560px; overflow: hidden; } .studio-pic .ai-tag { top: 14px; right: auto; left: 16px; }
+    .studio-pic { position: relative; height: 560px; overflow: hidden; }
     .studio { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; } video.studio { opacity: 0; transition: opacity .6s; } video.studio.on { opacity: 1; }
     .studio-split .offer-banner-inner { max-width: 560px; padding: 56px 48px; } .studio-split h2 { font-size: clamp(34px, 4vw, 54px); line-height: 1.1; } .studio-split p { color: rgba(255,255,255,.8); }
     @media (max-width: 768px) {
@@ -368,7 +367,6 @@
     <img class="hero-photo" data-v="Images/home/men" data-src="Images/home/men-900.webp" data-srcset="Images/home/men-600.webp 480w, Images/home/men-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="900" height="1200" alt="">
     <img class="hero-photo" data-v="Images/home/bride" data-src="Images/home/bride-900.webp" data-srcset="Images/home/bride-600.webp 480w, Images/home/bride-900.webp 720w" sizes="(max-width:768px) 60vw, 50vw" width="600" height="800" alt="">
   </div>
-  <span class="ai-tag" id="hero-ai">AI মডেল</span>
   <div class="hero-inner">
     <a class="hero-offer" id="xmas-strip" href="#xmas-offer" hidden><b>২০% ছাড়</b> ₹১,০০০-এর বেশি বিলে · ৫ জানুয়ারি পর্যন্ত</a>
     <div class="hero-status-pill" aria-label="Availability">
@@ -552,7 +550,7 @@
 
 <!-- OFFER BANNER -->
 <div class="offer-banner studio-split">
-  <div class="studio-pic"><img class="studio" src="Images/home/studio.webp" width="720" height="960" loading="lazy" decoding="async" alt=""><span class="ai-tag">AI মডেল</span></div>
+  <div class="studio-pic"><img class="studio" src="Images/home/studio.webp" width="720" height="960" loading="lazy" decoding="async" alt=""></div>
   <div class="offer-banner-inner">
     <h2>পান <em>১০% ছাড়</em> প্রথমবার এলে</h2>
     <p>সরাসরি এলে বা হোয়াটসঅ্যাপে বুক করলে এই অফারের কথা জানান। পুরুষ, মহিলা ও বাচ্চাদের সব পরিষেবায় প্রযোজ্য।</p>
@@ -685,7 +683,6 @@
 <!-- PRE-FOOTER CTA -->
 <section class="footer-cta" aria-label="Booking call to action">
   <img class="closing" src="Images/home/closing.webp" width="720" height="960" loading="lazy" decoding="async" alt="">
-  <span class="ai-tag">AI মডেল</span>
   <div class="footer-cta-inner">
     <div>
       <div class="section-label">চার্মড-এ আসুন</div>
@@ -704,7 +701,6 @@
 </main>
 <dialog id="film" aria-labelledby="film-name">
   <div class="film-stage"></div>
-  <span class="ai-tag" id="film-ai" hidden>AI মডেল</span>
   <div class="film-bars" aria-hidden="true"></div>
   <button type="button" class="film-x" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
   <div class="film-info"><div><strong id="film-name"></strong><span id="film-meta"></span></div><a class="btn-primary" id="film-book" href="#">বুক করুন</a></div>
@@ -789,7 +785,7 @@
     function load(i) { var p = ph[i]; if (p.dataset.src) { p.srcset = p.dataset.srcset; p.src = p.dataset.src; delete p.dataset.src; } }
     function show(i) {
       i = (i + ph.length) % ph.length; if (i === cur) return; load(i); cur = i;
-      ph.forEach(function (p, k) { p.classList.toggle('on', k === i); }); ai.hidden = !ph[i].dataset.v; if (vids[i]) vids[i].currentTime = 0;
+      ph.forEach(function (p, k) { p.classList.toggle('on', k === i); }); if (vids[i]) vids[i].currentTime = 0;
       tb.forEach(function (b, k) { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); });
       h1.style.minHeight = h1.offsetHeight + 'px';
       var d = tb[i].dataset, em = document.createElement('em'); em.textContent = d.c; h1.textContent = d.a; h1.appendChild(document.createElement('br'));
@@ -797,7 +793,7 @@
       if (!calm && h1.animate) h1.animate([{ transform: 'translate3d(0,11px,0)', opacity: .42 }, { transform: 'none', opacity: 1 }], { duration: 540, easing: 'cubic-bezier(.16,.75,.27,1)' });
       run();
     }
-    var on = !calm, live = false, seen = true, vids = [], ai = document.getElementById('hero-ai');
+    var on = !calm, live = false, seen = true, vids = [];
     var still = calm || (navigator.connection && navigator.connection.saveData), size = matchMedia('(max-width: 768px)').matches ? '-m.mp4' : '-d.mp4';
     function clip(i) {
       if (still || !ph[i].dataset.v) return null;
@@ -837,13 +833,26 @@
       }, { threshold: .3 }).observe(cl);
     });
 
-    // Watch buttons: a short AI-model clip (labelled), then photos of our own work
-    var film = document.getElementById('film'), stage = film.querySelector('.film-stage'), bars = film.querySelector('.film-bars'), fi = 0, fn = 0, ft, fv, fai = document.getElementById('film-ai');
+    // Service cards: the clip plays while the mouse is over the card (loaded only then)
+    if (!still && matchMedia('(hover: hover) and (pointer: fine)').matches) document.querySelectorAll('.book-card').forEach(function (c) {
+      var hv, wait, over = false;
+      function stop() { over = false; clearTimeout(wait); if (hv) { hv.pause(); hv.classList.remove('on'); } }
+      c.addEventListener('mouseenter', function () {
+        over = true; clearTimeout(wait); wait = setTimeout(function () {
+          if (!hv) { hv = document.createElement('video'); hv.muted = hv.defaultMuted = hv.playsInline = hv.loop = true; hv.setAttribute('playsinline', ''); hv.setAttribute('aria-hidden', 'true'); hv.addEventListener('playing', function () { if (over) hv.classList.add('on'); }); hv.src = 'Images/home/w-' + c.querySelector('.watch').dataset.set + '.mp4'; c.querySelector('.pic').appendChild(hv); }
+          hv.currentTime = 0; var p = hv.play(); if (p) p.catch(function () {});
+        }, 120);
+      });
+      c.addEventListener('mouseleave', stop); c.querySelector('.watch').addEventListener('click', stop);
+    });
+
+    // Watch buttons: a short AI-model clip, then photos of our own work
+    var film = document.getElementById('film'), stage = film.querySelector('.film-stage'), bars = film.querySelector('.film-bars'), fi = 0, fn = 0, ft, fv;
     function frame(i) {
       clearTimeout(ft); if (i < 0) i = 0; if (i >= fn) { film.close(); return; } fi = i;
       [].forEach.call(stage.children, function (m, k) { m.classList.toggle('on', k === i); });
       [].forEach.call(bars.children, function (m, k) { m.className = k < i || (calm && k === i) ? 'done' : k === i ? 'run' : ''; });
-      var isV = stage.children[i] === fv; fai.hidden = !isV && fn > 1; bars.children[i].style.setProperty('--t', fn && isV && fv.duration ? fv.duration + 's' : isV ? '6s' : '2s');
+      var isV = stage.children[i] === fv; bars.children[i].style.setProperty('--t', fn && isV && fv.duration ? fv.duration + 's' : isV ? '6s' : '2s');
       if (fv) { if (isV) { fv.currentTime = 0; var p = fv.play(); if (p) p.catch(function () {}); } else fv.pause(); }
       if (!calm) ft = setTimeout(function () { if (fi + 1 < fn) frame(fi + 1); }, isV ? 9000 : 2000);
     }
