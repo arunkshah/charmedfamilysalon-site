@@ -282,6 +282,32 @@
       .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
       .gallery-item:first-child { grid-row: span 1; }
     }
+    /* ── SHORTER HOMEPAGE ── */
+    .book-more { text-align: center; margin-top: 32px; } #book-all { border-color: var(--bronze); color: var(--dark2); background: none; cursor: pointer; font-family: var(--sans); }
+    #book-all[hidden] { display: none; }
+    .menu-split { display: grid; grid-template-columns: 5fr 7fr; gap: 28px 72px; align-items: start; } .menu-split .btn-primary { margin-top: 28px; }
+    .menu-list { border-top: 1px solid var(--border); }
+    .menu-row { display: grid; grid-template-columns: 190px 1fr 20px; gap: 4px 20px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--border); color: var(--dark2); text-decoration: none; }
+    .menu-row h3 { font: 500 24px/1.2 var(--serif); margin: 0; transition: color .2s; } .menu-row:hover h3 { color: #855f2b; }
+    .menu-row svg { color: var(--bronze); transition: transform .3s; } .menu-row:hover svg { transform: translateX(5px); }
+    .menu-items { font-size: 14px; line-height: 1.6; color: var(--muted); } .menu-items span:not(:last-child)::after { content: ' · '; }
+    .menu-notes { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 48px; } .menu-notes p { font-size: 14px; line-height: 1.7; color: var(--muted); margin: 0; }
+    .why-grid { margin-top: 40px; } .why-num { font-size: 44px; margin-bottom: 8px; }
+    @media (max-width: 768px) {
+      .book-bg, .services-bg, .gallery-bg, .testimonials-bg, .why-bg { padding-top: 52px; padding-bottom: 52px; }
+      .book-bg .services-header { gap: 10px; margin-bottom: 18px; } .book-bg .section-desc { margin-bottom: 0; }
+      .book-tabs { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px 20px; padding: 2px 20px; scrollbar-width: none; } .book-tabs::-webkit-scrollbar { display: none; } .book-tabs button { flex: none; padding: 0 16px; }
+      .book-grid.few .book-card:nth-child(n+7) { display: none; } .few + .book-more a { display: none; } .book-more { margin-top: 24px; }
+      .menu-split { grid-template-columns: 1fr; gap: 24px; } .menu-split .btn-primary { margin-top: 20px; }
+      .menu-row { grid-template-columns: 1fr 20px; padding: 15px 0; } .menu-row h3 { font-size: 22px; } .menu-items { grid-column: 1; grid-row: 2; } .menu-row svg { grid-column: 2; grid-row: 1 / span 2; }
+      .menu-notes { grid-template-columns: 1fr; }
+      .studio-pic { height: 72vw; } .studio-split .offer-banner-inner { padding: 28px 20px 40px; }
+      .gallery-bg .section-desc { margin-bottom: 24px !important; } .gp-grid { margin-bottom: 24px; } .gp { height: 140px; } .gp.wide { height: 190px; }
+      .testimonials-grid { display: flex; align-items: stretch; gap: 12px; margin: 24px -20px 0; padding: 0 20px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 20px; scrollbar-width: none; } .testimonials-grid::-webkit-scrollbar { display: none; }
+      .testimonial-card { flex: 0 0 84%; scroll-snap-align: start; padding: 26px 22px; display: flex; flex-direction: column; } .testimonial-card.rv { opacity: 1; transform: none; } .testimonial-author { margin-top: auto; }
+      .testimonials-grid + div { margin-top: 24px !important; }
+      .why-grid { grid-template-columns: 1fr; gap: 20px; margin-top: 24px; } .why-item { display: grid; grid-template-columns: 44px 1fr; } .why-num { font-size: 30px; line-height: 1.1; margin: 0; grid-row: 1 / span 2; color: var(--bronze); } .why-item h3 { font-size: 21px; margin-bottom: 4px; } .why-item p { font-size: 14px; line-height: 1.6; }
+    }
   </style>
   <style>html[lang]{--sans:'Hind Siliguri','DM Sans',sans-serif;--serif:'Noto Serif Bengali','Cormorant Garamond',serif} h1,h2,h3,h1 em,h2 em,h3 em{font-style:normal!important;letter-spacing:0!important;line-height:1.35!important} h1{font-size:clamp(34px,5vw,60px)} .section-label,.audience-tag,.footer-col h4,.drawer-section h4,.hero-status-pill{letter-spacing:0!important;text-transform:none!important;font-size:14px} .testimonial-text{font-family:'Cormorant Garamond',serif}</style>
 </head>
@@ -431,103 +457,30 @@
       <div class="book-card" data-cat="kids"><span class="pic"><img src="Images/home/c-boys.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">ছেলেদের হেয়ারকাট (বাচ্চা)</span><span class="book-meta"><b>₹200</b> · 40 মিনিট</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=f5694b0f-e9e9-4150-9663-f72b2ca2006a&amp;utm_source=website">বুক করুন</a><button type="button" class="watch" data-set="boys" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>দেখুন</span> <span>0:06</span></button></div>
       <div class="book-card" data-cat="kids"><span class="pic"><img src="Images/home/c-girls.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">মেয়েদের হেয়ারকাট (বাচ্চা)</span><span class="book-meta"><b>₹300</b> · 30 মিনিট</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=03d53d90-6209-4d7a-bb9f-f85413560ce8&amp;utm_source=website">বুক করুন</a><button type="button" class="watch" data-set="girls" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>দেখুন</span> <span>0:06</span></button></div>
     </div>
-    <div style="text-align:center;margin-top:32px"><a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-primary">অনলাইনে সব পরিষেবা দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    <div class="book-more"><button type="button" class="btn-outline" id="book-all" hidden>১২টি পরিষেবাই দেখুন</button><a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-primary">অনলাইনে সব পরিষেবা দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
   </div>
 </section>
 
-<!-- AUDIENCE STRIP — For Him / For Her / For Kids -->
-<section class="audience-bg" aria-label="Services by audience">
-  <div class="section-inner">
-    <div class="services-header">
-      <div>
-        <div class="section-label">সবার জন্য</div>
-        <h2>একটাই স্যালোঁ, <em>পরিবারের সবার</em> জন্য।</h2>
-      </div>
-      <p class="section-desc">চটজলদি দাড়ি ট্রিম, পুরো চুলে রং বা বাচ্চাদের চুল কাটা, সবই এখানে হয়।</p>
-    </div>
-    <div class="audience-grid">
-      <a href="services.html#mens" class="audience-card dark">
-        <span class="audience-tag" style="color:var(--bronze)">পুরুষদের জন্য</span>
-        <h3>পুরুষদের <em>গ্রুমিং</em></h3>
-        <p>নিখুঁত হেয়ারকাট, দাড়ি স্টাইলিং, ক্লিন শেভ, ফেসিয়াল, হেয়ার কালার ও হেড মাসাজ।</p>
-        <span class="audience-link">পুরুষদের মেনু দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>
-      <a href="services.html#hair" class="audience-card">
-        <span class="audience-tag">মহিলাদের জন্য</span>
-        <h3>মহিলাদের <em>বিউটি</em></h3>
-        <p>চুল, ত্বক, মেকআপ ও বিয়ের সাজ। প্রশিক্ষিত স্টাইলিস্ট, ভালো ব্র্যান্ডের পণ্য।</p>
-        <span class="audience-link">মহিলাদের মেনু দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>
-      <a href="services.html#hair" class="audience-card">
-        <span class="audience-tag">বাচ্চাদের জন্য</span>
-        <h3>বাচ্চাদের <em>হেয়ারকাট</em></h3>
-        <p>সব বয়সের বাচ্চাদের জন্য যত্ন ও ধৈর্য নিয়ে চুল কাটা।</p>
-        <span class="audience-link">বাচ্চাদের মেনু দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section class="services-bg">
-  <div class="section-inner">
-    <div class="services-header">
-      <div>
-        <div class="section-label">আমরা কী কী করি</div>
-        <h2>আমাদের <em>পরিষেবা</em></h2>
-      </div>
+<!-- SERVICES: one list -->
+<section class="services-bg" id="services">
+  <div class="section-inner menu-split">
+    <div>
+      <div class="section-label">আমরা কী কী করি</div>
+      <h2>আমাদের <em>পরিষেবা</em></h2>
       <p class="section-desc">পুরুষদের হেয়ারকাট থেকে বিয়ের সম্পূর্ণ সাজ, গড়িয়ায় পরিবারের যা যা দরকার।</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <h3>পুরুষদের গ্রুমিং</h3>
-        <p>প্রশিক্ষিত বার্বারের হাতে হেয়ারকাট, দাড়ি স্টাইলিং ও শেভ।</p>
-        <ul class="service-items"><li>হেয়ারকাট</li><li>দাড়ি ট্রিম</li><li>শেভ</li><li>হেয়ার কালার</li><li>পুরুষদের ফেসিয়াল</li></ul>
-      </div>
-      <div class="service-card">
-        <h3>চুলের পরিষেবা</h3>
-        <p>মহিলাদের জন্য কাট, কালার ও ট্রিটমেন্ট, ভালো মানের পণ্য দিয়ে।</p>
-        <ul class="service-items"><li>হেয়ারকাট</li><li>হেয়ার কালার</li><li>কেরাটিন</li><li>স্মুদনিং</li><li>হেয়ার স্পা</li></ul>
-      </div>
-      <div class="service-card">
-        <h3>ত্বকের যত্ন</h3>
-        <p>সব ধরনের ত্বকের জন্য স্কিন ট্রিটমেন্ট।</p>
-        <ul class="service-items"><li>ফেসিয়াল</li><li>ক্লিনআপ</li><li>ডি-ট্যান</li><li>ব্লিচ</li><li>ওয়াক্সিং</li></ul>
-      </div>
-      <div class="service-card">
-        <h3>মেকআপ</h3>
-        <p>পার্টি থেকে বিয়ে, প্রতিটি অনুষ্ঠানের জন্য পেশাদার মেকআপ।</p>
-        <ul class="service-items"><li>ব্রাইডাল মেকআপ</li><li>পার্টি মেকআপ</li><li>আই মেকআপ</li><li>শাড়ি পরানো</li></ul>
-      </div>
-      
-    </div>
-    <p style="text-align:center;margin:28px auto 0;max-width:680px;color:var(--muted);font-size:14px;line-height:1.7;"><b style="color:var(--dark2)">বিয়ে সামনে?</b> দেখুন আমাদের <a href="wedding-packages-garia.html" style="color:var(--bronze);font-weight:500;">বর, কনে ও দম্পতিদের বিয়ের প্যাকেজ</a>, ₹৯৯৯ থেকে শুরু। মার্চ ২০২৭ পর্যন্ত, শর্ত প্রযোজ্য।</p>
-    <p style="text-align:center;margin:28px auto 0;max-width:680px;color:var(--muted);font-size:14px;line-height:1.7;">পরিবারের একাধিক জনের জন্য বুকিং করছেন? দেখুন আমাদের <a href="family-salon-offer-garia.html" style="color:var(--bronze);font-weight:500;">ফ্যামিলি স্যালোঁ গাইড</a>.</p>
-    <div style="text-align:center; margin-top:48px;">
       <a href="services.html" class="btn-primary">দাম সহ পুরো মেনু দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
-  </div>
-</section>
-
-<!-- MEN'S GROOMING FEATURE STRIP -->
-<section class="mens-strip" aria-label="Men's grooming highlights">
-  <div class="mens-strip-inner">
-    <div>
-      <div class="section-label">পুরুষদের জন্য</div>
-      <h2>আসল <em>বার্বার চেয়ার</em><br>অপেক্ষা ছাড়াই।</h2>
-      <p>নিখুঁত কাট, সুন্দর ফিনিশ। প্রতি সপ্তাহের ট্রিম হোক বা বিশেষ দিনের আগে সম্পূর্ণ গ্রুমিং, আমাদের প্রশিক্ষিত বার্বাররা কাজটা ভালোই জানেন।</p>
-      <a href="services.html#mens" class="btn-outline" style="border-color:var(--bronze);color:var(--gold-accent);">পুরুষদের মেনু দেখুন <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <div class="menu-list">
+      <a href="services.html#mens" class="menu-row"><h3>পুরুষদের গ্রুমিং</h3><span class="menu-items"><span>হেয়ারকাট</span><span>দাড়ি ট্রিম</span><span>শেভ</span><span>হেয়ার কালার</span><span>পুরুষদের ফেসিয়াল</span><span>হেড মাসাজ</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#hair" class="menu-row"><h3>চুলের পরিষেবা</h3><span class="menu-items"><span>হেয়ারকাট</span><span>হেয়ার কালার</span><span>কেরাটিন</span><span>স্মুদনিং</span><span>হেয়ার স্পা</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#skin" class="menu-row"><h3>ত্বকের যত্ন</h3><span class="menu-items"><span>ফেসিয়াল</span><span>ক্লিনআপ</span><span>ডি-ট্যান</span><span>ব্লিচ</span><span>ওয়াক্সিং</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#makeup" class="menu-row"><h3>মেকআপ</h3><span class="menu-items"><span>ব্রাইডাল মেকআপ</span><span>পার্টি মেকআপ</span><span>আই মেকআপ</span><span>শাড়ি পরানো</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#hair" class="menu-row"><h3>বাচ্চাদের জন্য</h3><span class="menu-items"><span>ছেলেদের হেয়ারকাট (বাচ্চা)</span><span>মেয়েদের হেয়ারকাট (বাচ্চা)</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
     </div>
-    <ul class="mens-features" aria-label="Men's services available">
-      <li>হেয়ারকাট ও স্টাইলিং</li>
-      <li>দাড়ি ট্রিম ও স্টাইলিং</li>
-      <li>ক্লিন রেজার শেভ</li>
-      <li>দাড়ির রং</li>
-      <li>পুরুষদের হেয়ার কালার</li>
-      <li>পুরুষদের ফেসিয়াল ও ক্লিনআপ</li>
-      <li>হেড মাসাজ</li>
-      <li>হেয়ার স্পা</li>
-    </ul>
+    <div class="menu-notes">
+      <p><b style="color:var(--dark2)">বিয়ে সামনে?</b> দেখুন আমাদের <a href="wedding-packages-garia.html" style="color:var(--bronze);font-weight:500;">বর, কনে ও দম্পতিদের বিয়ের প্যাকেজ</a>, ₹৯৯৯ থেকে শুরু। মার্চ ২০২৭ পর্যন্ত, শর্ত প্রযোজ্য।</p>
+      <p>পরিবারের একাধিক জনের জন্য বুকিং করছেন? দেখুন আমাদের <a href="family-salon-offer-garia.html" style="color:var(--bronze);font-weight:500;">ফ্যামিলি স্যালোঁ গাইড</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -554,34 +507,10 @@
 
     <div class="gp-grid"><a href="gallery.html" class="gp wide"><img src="Images/home/g-salon.webp" width="800" height="600" loading="lazy" decoding="async" alt="Inside Charmed Family Salon, Garia"></a><a href="gallery.html" class="gp "><img src="Images/home/g-hair.webp" width="500" height="600" loading="lazy" decoding="async" alt="Smooth straight hair after treatment"></a><a href="gallery.html" class="gp "><img src="Images/home/g-men.webp" width="500" height="600" loading="lazy" decoding="async" alt="Men's haircut, back view"></a><a href="gallery.html" class="gp "><img src="Images/home/g-colour.webp" width="500" height="600" loading="lazy" decoding="async" alt="Coloured and styled hair"></a><a href="gallery.html" class="gp wide"><img src="Images/home/g-team.webp" width="800" height="600" loading="lazy" decoding="async" alt="The Charmed team at the salon"></a></div>
 
-    <!-- Category quick-links -->
-    <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:36px;">
-      <a href="gallery.html#salon" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-        স্যালোঁর ভেতর
-      </a>
-      <a href="gallery.html#hair" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3c0 5 4 7 4 12"/><path d="M18 3c0 5-4 7-4 12"/><path d="M12 3c0 5 0 7 0 12"/><path d="M6 21h12"/></svg>
-        চুলের পরিষেবা
-      </a>
-      <a href="gallery.html#bridal" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-        ব্রাইডাল ও মেকআপ
-      </a>
-      <a href="gallery.html#men" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
-        পুরুষদের গ্রুমিং
-      </a>
-      </div>
-
     <!-- Primary CTA -->
     <a href="gallery.html" class="btn-primary">
       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
       পুরো গ্যালারি দেখুন
-    </a>
-    <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="btn-ghost" target="_blank" rel="noopener" style="margin-left:16px;">
-      গুগলে দেখুন
-      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
     </a>
   </div>
 </section>
@@ -863,15 +792,21 @@
           var f = document.createDocumentFragment(); c.data.split(/(\s+)/).forEach(function (s) { if (!s.trim()) { f.appendChild(document.createTextNode(s)); return; } var w = document.createElement('span'); w.className = 'w'; w.style.setProperty('--i', n++); w.textContent = s; f.appendChild(w); }); node.replaceChild(f, c);
         }); })(h); io.observe(h);
       });
-      main.querySelectorAll('.book-grid, .gp-grid, .audience-grid, .services-grid, .testimonials-grid, .why-grid').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.classList.add('rv'); c.style.setProperty('--d', (i % 4) * .09 + 's'); io.observe(c); }); });
+      main.querySelectorAll('.book-grid, .gp-grid, .menu-list, .testimonials-grid, .why-grid').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.classList.add('rv'); c.style.setProperty('--d', (i % 4) * .09 + 's'); io.observe(c); }); });
       main.querySelectorAll('.section-desc, .section-label').forEach(function (c) { if (!c.closest('.rv')) { c.classList.add('rv'); io.observe(c); } });
       var fx = document.querySelector('.facts'); fx.classList.add('go'); io.observe(fx);
       var busy = false; addEventListener('scroll', function () { if (busy) return; busy = true; requestAnimationFrame(function () { busy = false; root.style.setProperty('--drift', 1 + .06 * Math.min(1, scrollY / hero.offsetHeight)); root.style.setProperty('--spin', scrollY * .06 + 'deg'); }); }, { passive: true });
     }
+    // Phones start with six service cards; the button shows the rest
+    var grid = document.querySelector('.book-grid'), more = document.getElementById('book-all'), allOn = false, small = matchMedia('(max-width: 768px)');
+    function few(x) { grid.classList.toggle('few', x); more.hidden = !(x && small.matches); }
+    more.addEventListener('click', function () { allOn = true; few(false); var a = grid.children[6].querySelector('.book-go'); a.focus({ preventScroll: true }); });
+    small.addEventListener('change', function () { few(grid.classList.contains('few')); }); few(true);
     var fb = [].slice.call(document.querySelectorAll('.book-tabs button'));
     fb.forEach(function (b) { b.addEventListener('click', function () {
       fb.forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
       document.querySelectorAll('.book-card').forEach(function (c) { c.hidden = b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f; });
+      few(b.dataset.f === 'all' && !allOn);
     }); });
   })();
 </script>

@@ -284,6 +284,32 @@
       .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
       .gallery-item:first-child { grid-row: span 1; }
     }
+    /* ── SHORTER HOMEPAGE ── */
+    .book-more { text-align: center; margin-top: 32px; } #book-all { border-color: var(--bronze); color: var(--dark2); background: none; cursor: pointer; font-family: var(--sans); }
+    #book-all[hidden] { display: none; }
+    .menu-split { display: grid; grid-template-columns: 5fr 7fr; gap: 28px 72px; align-items: start; } .menu-split .btn-primary { margin-top: 28px; }
+    .menu-list { border-top: 1px solid var(--border); }
+    .menu-row { display: grid; grid-template-columns: 190px 1fr 20px; gap: 4px 20px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--border); color: var(--dark2); text-decoration: none; }
+    .menu-row h3 { font: 500 24px/1.2 var(--serif); margin: 0; transition: color .2s; } .menu-row:hover h3 { color: #855f2b; }
+    .menu-row svg { color: var(--bronze); transition: transform .3s; } .menu-row:hover svg { transform: translateX(5px); }
+    .menu-items { font-size: 14px; line-height: 1.6; color: var(--muted); } .menu-items span:not(:last-child)::after { content: ' · '; }
+    .menu-notes { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 48px; } .menu-notes p { font-size: 14px; line-height: 1.7; color: var(--muted); margin: 0; }
+    .why-grid { margin-top: 40px; } .why-num { font-size: 44px; margin-bottom: 8px; }
+    @media (max-width: 768px) {
+      .book-bg, .services-bg, .gallery-bg, .testimonials-bg, .why-bg { padding-top: 52px; padding-bottom: 52px; }
+      .book-bg .services-header { gap: 10px; margin-bottom: 18px; } .book-bg .section-desc { margin-bottom: 0; }
+      .book-tabs { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px 20px; padding: 2px 20px; scrollbar-width: none; } .book-tabs::-webkit-scrollbar { display: none; } .book-tabs button { flex: none; padding: 0 16px; }
+      .book-grid.few .book-card:nth-child(n+7) { display: none; } .few + .book-more a { display: none; } .book-more { margin-top: 24px; }
+      .menu-split { grid-template-columns: 1fr; gap: 24px; } .menu-split .btn-primary { margin-top: 20px; }
+      .menu-row { grid-template-columns: 1fr 20px; padding: 15px 0; } .menu-row h3 { font-size: 22px; } .menu-items { grid-column: 1; grid-row: 2; } .menu-row svg { grid-column: 2; grid-row: 1 / span 2; }
+      .menu-notes { grid-template-columns: 1fr; }
+      .studio-pic { height: 72vw; } .studio-split .offer-banner-inner { padding: 28px 20px 40px; }
+      .gallery-bg .section-desc { margin-bottom: 24px !important; } .gp-grid { margin-bottom: 24px; } .gp { height: 140px; } .gp.wide { height: 190px; }
+      .testimonials-grid { display: flex; align-items: stretch; gap: 12px; margin: 24px -20px 0; padding: 0 20px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 20px; scrollbar-width: none; } .testimonials-grid::-webkit-scrollbar { display: none; }
+      .testimonial-card { flex: 0 0 84%; scroll-snap-align: start; padding: 26px 22px; display: flex; flex-direction: column; } .testimonial-card.rv { opacity: 1; transform: none; } .testimonial-author { margin-top: auto; }
+      .testimonials-grid + div { margin-top: 24px !important; }
+      .why-grid { grid-template-columns: 1fr; gap: 20px; margin-top: 24px; } .why-item { display: grid; grid-template-columns: 44px 1fr; } .why-num { font-size: 30px; line-height: 1.1; margin: 0; grid-row: 1 / span 2; color: var(--bronze); } .why-item h3 { font-size: 21px; margin-bottom: 4px; } .why-item p { font-size: 14px; line-height: 1.6; }
+    }
   </style>
 </head>
 <body>
@@ -432,103 +458,30 @@
       <div class="book-card" data-cat="kids"><span class="pic"><img src="Images/home/c-boys.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Boys' haircut</span><span class="book-meta"><b>₹200</b> · 40 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=f5694b0f-e9e9-4150-9663-f72b2ca2006a&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="boys" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
       <div class="book-card" data-cat="kids"><span class="pic"><img src="Images/home/c-girls.webp" width="560" height="700" loading="lazy" decoding="async" alt=""></span><span class="book-name">Girls' haircut</span><span class="book-meta"><b>₹300</b> · 30 min</span><a class="book-go" href="https://app.charmedfamilysalon.com/book?service=03d53d90-6209-4d7a-bb9f-f85413560ce8&amp;utm_source=website">Book</a><button type="button" class="watch" data-set="girls" data-n="0"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg><span>Watch</span> <span>0:06</span></button></div>
     </div>
-    <div style="text-align:center;margin-top:32px"><a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-primary">See every service online <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+    <div class="book-more"><button type="button" class="btn-outline" id="book-all" hidden>Show all 12 services</button><a href="https://app.charmedfamilysalon.com/book?utm_source=website" class="btn-primary">See every service online <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
   </div>
 </section>
 
-<!-- AUDIENCE STRIP — For Him / For Her / For Kids -->
-<section class="audience-bg" aria-label="Services by audience">
-  <div class="section-inner">
-    <div class="services-header">
-      <div>
-        <div class="section-label">Built For Everyone</div>
-        <h2>One salon, <em>every member</em> of the family.</h2>
-      </div>
-      <p class="section-desc">Whether you're popping in for a quick beard trim, a full hair colour, or pampering the kids — we've got you covered.</p>
-    </div>
-    <div class="audience-grid">
-      <a href="services.html#mens" class="audience-card dark">
-        <span class="audience-tag" style="color:var(--bronze)">For Him</span>
-        <h3>Men's <em>Grooming</em></h3>
-        <p>Sharp haircuts, beard styling, clean shaves, men's facials, hair colour and head massages — done right.</p>
-        <span class="audience-link">View Men's Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>
-      <a href="services.html#hair" class="audience-card">
-        <span class="audience-tag">For Her</span>
-        <h3>Women's <em>Beauty</em></h3>
-        <p>Hair, skin, makeup and bridal — premium treatments by trained stylists using top brands.</p>
-        <span class="audience-link">View Women's Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>
-      <a href="services.html#hair" class="audience-card">
-        <span class="audience-tag">For Kids</span>
-        <h3>Kids' <em>Cuts</em></h3>
-        <p>Gentle, patient haircuts for children of all ages — making every kid's first chair a happy one.</p>
-        <span class="audience-link">View Kids' Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section class="services-bg">
-  <div class="section-inner">
-    <div class="services-header">
-      <div>
-        <div class="section-label">What We Offer</div>
-        <h2>Our <em>Services</em></h2>
-      </div>
+<!-- SERVICES: one list -->
+<section class="services-bg" id="services">
+  <div class="section-inner menu-split">
+    <div>
+      <div class="section-label">What We Offer</div>
+      <h2>Our <em>Services</em></h2>
       <p class="section-desc">From a quick men's haircut to a full bridal transformation — everything your family needs in Garia.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <h3>Men's Grooming</h3>
-        <p>Haircuts, beard styling, shaves and grooming essentials by trained barbers.</p>
-        <ul class="service-items"><li>Haircut</li><li>Beard Trim</li><li>Shave</li><li>Hair Colour</li><li>Men's Facial</li></ul>
-      </div>
-      <div class="service-card">
-        <h3>Hair Services</h3>
-        <p>Expert cuts, colours and treatments for women using premium products.</p>
-        <ul class="service-items"><li>Haircut</li><li>Hair Colour</li><li>Keratin</li><li>Smoothening</li><li>Hair Spa</li></ul>
-      </div>
-      <div class="service-card">
-        <h3>Skin Care</h3>
-        <p>Glow from within with advanced skin treatments for all skin types.</p>
-        <ul class="service-items"><li>Facial</li><li>Cleanup</li><li>Detan</li><li>Bleach</li><li>Waxing</li></ul>
-      </div>
-      <div class="service-card">
-        <h3>Makeup</h3>
-        <p>Professional looks for every occasion — from parties to bridal days.</p>
-        <ul class="service-items"><li>Bridal Makeup</li><li>Party Makeup</li><li>Eye Makeup</li><li>Saree Draping</li></ul>
-      </div>
-      
-    </div>
-    <p style="text-align:center;margin:28px auto 0;max-width:680px;color:var(--muted);font-size:14px;line-height:1.7;"><b style="color:var(--dark2)">Getting married?</b> See our <a href="wedding-packages-garia.html" style="color:var(--bronze);font-weight:500;">Wedding Season Packages for bride, groom &amp; couples</a>, from ₹999. Valid till March 2027, T&amp;C apply.</p>
-    <p style="text-align:center;margin:28px auto 0;max-width:680px;color:var(--muted);font-size:14px;line-height:1.7;">Planning appointments for more than one family member? See our <a href="family-salon-offer-garia.html" style="color:var(--bronze);font-weight:500;">family salon guide for hair, grooming, skin and makeup services</a>.</p>
-    <div style="text-align:center; margin-top:48px;">
       <a href="services.html" class="btn-primary">View Full Menu with Prices <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
-  </div>
-</section>
-
-<!-- MEN'S GROOMING FEATURE STRIP -->
-<section class="mens-strip" aria-label="Men's grooming highlights">
-  <div class="mens-strip-inner">
-    <div>
-      <div class="section-label">For Him</div>
-      <h2>A proper <em>barber chair</em>,<br>without the wait.</h2>
-      <p>Sharp cuts, sharper finish. Whether it's a weekly tidy-up or a full grooming reset before a big day — our trained barbers know the difference between "trim the sides" and a proper fade.</p>
-      <a href="services.html#mens" class="btn-outline" style="border-color:var(--bronze);color:var(--gold-accent);">Explore Men's Menu <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <div class="menu-list">
+      <a href="services.html#mens" class="menu-row"><h3>Men's Grooming</h3><span class="menu-items"><span>Haircut</span><span>Beard Trim</span><span>Shave</span><span>Hair Colour</span><span>Men's Facial</span><span>Head Massage</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#hair" class="menu-row"><h3>Hair Services</h3><span class="menu-items"><span>Haircut</span><span>Hair Colour</span><span>Keratin</span><span>Smoothening</span><span>Hair Spa</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#skin" class="menu-row"><h3>Skin Care</h3><span class="menu-items"><span>Facial</span><span>Cleanup</span><span>Detan</span><span>Bleach</span><span>Waxing</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#makeup" class="menu-row"><h3>Makeup</h3><span class="menu-items"><span>Bridal Makeup</span><span>Party Makeup</span><span>Eye Makeup</span><span>Saree Draping</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="services.html#hair" class="menu-row"><h3>For Kids</h3><span class="menu-items"><span>Boys' haircut</span><span>Girls' haircut</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
     </div>
-    <ul class="mens-features" aria-label="Men's services available">
-      <li>Haircut &amp; Styling</li>
-      <li>Beard Trim &amp; Styling</li>
-      <li>Clean Razor Shave</li>
-      <li>Beard Colour</li>
-      <li>Men's Hair Colour</li>
-      <li>Men's Facial &amp; Cleanup</li>
-      <li>Head Massage</li>
-      <li>Hair Spa</li>
-    </ul>
+    <div class="menu-notes">
+      <p><b style="color:var(--dark2)">Getting married?</b> See our <a href="wedding-packages-garia.html" style="color:var(--bronze);font-weight:500;">Wedding Season Packages for bride, groom &amp; couples</a>, from ₹999. Valid till March 2027, T&amp;C apply.</p>
+      <p>Planning appointments for more than one family member? See our <a href="family-salon-offer-garia.html" style="color:var(--bronze);font-weight:500;">family salon guide for hair, grooming, skin and makeup services</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -555,34 +508,10 @@
 
     <div class="gp-grid"><a href="gallery.html" class="gp wide"><img src="Images/home/g-salon.webp" width="800" height="600" loading="lazy" decoding="async" alt="Inside Charmed Family Salon, Garia"></a><a href="gallery.html" class="gp "><img src="Images/home/g-hair.webp" width="500" height="600" loading="lazy" decoding="async" alt="Smooth straight hair after treatment"></a><a href="gallery.html" class="gp "><img src="Images/home/g-men.webp" width="500" height="600" loading="lazy" decoding="async" alt="Men's haircut, back view"></a><a href="gallery.html" class="gp "><img src="Images/home/g-colour.webp" width="500" height="600" loading="lazy" decoding="async" alt="Coloured and styled hair"></a><a href="gallery.html" class="gp wide"><img src="Images/home/g-team.webp" width="800" height="600" loading="lazy" decoding="async" alt="The Charmed team at the salon"></a></div>
 
-    <!-- Category quick-links -->
-    <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:36px;">
-      <a href="gallery.html#salon" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-        Salon &amp; Interior
-      </a>
-      <a href="gallery.html#hair" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3c0 5 4 7 4 12"/><path d="M18 3c0 5-4 7-4 12"/><path d="M12 3c0 5 0 7 0 12"/><path d="M6 21h12"/></svg>
-        Hair Services
-      </a>
-      <a href="gallery.html#bridal" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-        Bridal &amp; Makeup
-      </a>
-      <a href="gallery.html#men" class="gallery-pill">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
-        Men's Grooming
-      </a>
-      </div>
-
     <!-- Primary CTA -->
     <a href="gallery.html" class="btn-primary">
       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
       View Full Gallery
-    </a>
-    <a href="https://maps.app.goo.gl/Vx6F6hEFS8VhswXE6?g_st=ipc" class="btn-ghost" target="_blank" rel="noopener" style="margin-left:16px;">
-      See on Google
-      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
     </a>
   </div>
 </section>
@@ -864,15 +793,21 @@
           var f = document.createDocumentFragment(); c.data.split(/(\s+)/).forEach(function (s) { if (!s.trim()) { f.appendChild(document.createTextNode(s)); return; } var w = document.createElement('span'); w.className = 'w'; w.style.setProperty('--i', n++); w.textContent = s; f.appendChild(w); }); node.replaceChild(f, c);
         }); })(h); io.observe(h);
       });
-      main.querySelectorAll('.book-grid, .gp-grid, .audience-grid, .services-grid, .testimonials-grid, .why-grid').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.classList.add('rv'); c.style.setProperty('--d', (i % 4) * .09 + 's'); io.observe(c); }); });
+      main.querySelectorAll('.book-grid, .gp-grid, .menu-list, .testimonials-grid, .why-grid').forEach(function (g) { [].slice.call(g.children).forEach(function (c, i) { c.classList.add('rv'); c.style.setProperty('--d', (i % 4) * .09 + 's'); io.observe(c); }); });
       main.querySelectorAll('.section-desc, .section-label').forEach(function (c) { if (!c.closest('.rv')) { c.classList.add('rv'); io.observe(c); } });
       var fx = document.querySelector('.facts'); fx.classList.add('go'); io.observe(fx);
       var busy = false; addEventListener('scroll', function () { if (busy) return; busy = true; requestAnimationFrame(function () { busy = false; root.style.setProperty('--drift', 1 + .06 * Math.min(1, scrollY / hero.offsetHeight)); root.style.setProperty('--spin', scrollY * .06 + 'deg'); }); }, { passive: true });
     }
+    // Phones start with six service cards; the button shows the rest
+    var grid = document.querySelector('.book-grid'), more = document.getElementById('book-all'), allOn = false, small = matchMedia('(max-width: 768px)');
+    function few(x) { grid.classList.toggle('few', x); more.hidden = !(x && small.matches); }
+    more.addEventListener('click', function () { allOn = true; few(false); var a = grid.children[6].querySelector('.book-go'); a.focus({ preventScroll: true }); });
+    small.addEventListener('change', function () { few(grid.classList.contains('few')); }); few(true);
     var fb = [].slice.call(document.querySelectorAll('.book-tabs button'));
     fb.forEach(function (b) { b.addEventListener('click', function () {
       fb.forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
       document.querySelectorAll('.book-card').forEach(function (c) { c.hidden = b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f; });
+      few(b.dataset.f === 'all' && !allOn);
     }); });
   })();
 </script>
